@@ -1,0 +1,674 @@
+# oʻzbekcha	русский	English
+(SMS bilan tasdiqlangan).	(подтверждён по SMS).	(verified by SMS).
+(bir nechtasini tanlash mumkin)	(можно выбрать несколько)	(you can choose several)
+, shundan OneID orqali:	, из них через OneID:	, of them via OneID:
+. Fuqarolar tibbiy yordamning kafolatlangan hajmini qonunda belgilangan tartibda davlat hisobidan oladi.	. Граждане получают гарантированный объём медицинской помощи за счёт государства в порядке, установленном законом.	. Citizens receive the guaranteed scope of medical care at the state's expense as established by law.
+. Javobni	. Ответ вы увидите	. You will see the answer
+. Onlayn:	. Онлайн:	. Online:
+. ShifoYoʻl faqat ism, tugʻilgan sana va jinsni oladi; PINFL ochiq saqlanmaydi (HMAC-xesh).	. ShifoYoʻl получает только имя, дату рождения и пол; ПИНФЛ не хранится в открытом виде (HMAC-хеш).	. ShifoYoʻl receives only name, date of birth and sex; the PINFL is never stored in plain form (HMAC hash).
+. Sogʻliqni saqlash vazirligi ishonch telefoni —	. Телефон доверия Министерства здравоохранения —	. Ministry of Health hotline —
+1 yoshgacha, 65+ yosh, homiladorlik va surunkali kasallik — daraja bittaga oshiriladi.	До 1 года, 65+ лет, беременность и хроническое заболевание — уровень повышается на один.	Under 1 year, 65+ years, pregnancy and a chronic disease raise the level by one.
+1-son oilaviy poliklinika (namuna)	Семейная поликлиника № 1 (образец)	Family polyclinic No. 1 (sample)
+1. Bemor	1. Пациент	1. Patient
+1. Muassasa rahbari	1. Руководитель учреждения	1. Head of the facility
+103 ga qoʻngʻiroq qilish	Позвонить 103	Call 103
+103 ga yoʻnaltirilgan	Направлено в 103	Referred to 103
+103 — Tez yordam	103 — Скорая	103 — Ambulance
+1–2 daqiqa	1–2 минуты	1–2 minutes
+1–2 soat ichida shoshilinch yordam kerak	Нужна срочная помощь в течение 1–2 часов	Urgent care needed within 1–2 hours
+2-son oilaviy poliklinika (namuna)	Семейная поликлиника № 2 (образец)	Family polyclinic No. 2 (sample)
+2. Hududiy boshqarma	2. Региональное управление	2. Regional health department
+2. Xavfli belgilar	2. Опасные признаки	2. Danger signs
+24 soatdan keyingi natija	Исход через 24 часа	Outcome after 24 hours
+3. Alomat	3. Симптом	3. Symptom
+3. Sogʻliqni saqlash vazirligi	3. Министерство здравоохранения	3. Ministry of Health
+3000 belgigacha. Tibbiy tashxis yoki shaxsiy hujjat raqamlarini yozmang.	До 3000 символов. Не указывайте диагнозы и номера личных документов.	Up to 3,000 characters. Do not include diagnoses or ID document numbers.
+4. Savollar	4. Вопросы	4. Questions
+4. Sud	4. Суд	4. Court
+5. Natija	5. Результат	5. Result
+500 mg, 1 tabletka	500 мг, 1 таблетка	500 mg, 1 tablet
+65 yoshdan katta, 1 yoshgacha, homilador va surunkali kasalligi bor bemorlarda daraja oshiriladi.	Для пациентов старше 65 лет, до 1 года, беременных и с хроническими заболеваниями уровень повышается.	The level is raised for patients over 65, under 1 year, pregnant or with chronic disease.
+: qaysi shifokorga va qanchalik tez borishni aniqlaydi.	: определяет, к какому врачу и как срочно идти.	: it determines which doctor to see and how soon.
+: tugʻilgan sana, jins va surunkali kasalliklar tavsiyani aniqroq qiladi.	: дата рождения, пол и хронические заболевания делают рекомендацию точнее.	: date of birth, sex and chronic diseases make the advice more accurate.
+AES-256 bilan shifrlanadi. «Shaxsga doir maʼlumotlar toʻgʻrisida»gi qonun talablariga muvofiq: maʼlumotlarni yuklab olish va oʻchirish huquqi.	Шифруются AES-256. В соответствии с Законом «О персональных данных»: право скачать и удалить свои данные.	Encrypted with AES-256. In line with the Law on Personal Data: the right to download and delete your data.
+Admin	Админ	Admin
+Administrator	Администратор	Administrator
+Ahvolim yomonlashdi	Мне стало хуже	I got worse
+Ahvolingiz qanday?	Как вы себя чувствуете?	How are you feeling?
+Aka-uka, opa-singil	Брат или сестра	Sibling
+Allergiya	Аллергия	Allergies
+Alomat	Симптом	Symptom
+Alomatlar qoʻllanmasi	Справочник симптомов	Symptom guide
+Alomatlar qoʻllanmasi — ShifoYoʻl	Справочник симптомов — ShifoYoʻl	Symptom guide — ShifoYoʻl
+Alomatni tanlang	Выберите симптом	Choose a symptom
+Alomatni tekshirish	Проверка симптомов	Symptom check
+Alomatni tekshirish — ShifoYoʻl	Проверка симптомов — ShifoYoʻl	Symptom check — ShifoYoʻl
+Aniq tavsiya	Чёткая рекомендация	Clear advice
+Anonim statistika	Анонимная статистика	Anonymous statistics
+Anonim statistika (faqat roziligingiz bilan): alomat turi, daraja, yosh guruhi, tuman. Ism, telefon va IP manzil saqlanmaydi.	Анонимная статистика (только с вашего согласия): тип симптома, уровень, возрастная группа, район. Имя, телефон и IP-адрес не сохраняются.	Anonymous statistics (only with your consent): symptom type, level, age group, district. Name, phone and IP address are not stored.
+Anonim, umumlashtirilgan maʼlumot. Ism va telefon koʻrinmaydi.	Анонимные обобщённые данные. Имена и телефоны не видны.	Anonymous, aggregated data. Names and phone numbers are not shown.
+Asosiy menyu	Главное меню	Main menu
+Asosiy qismga oʻtish	Перейти к основному содержанию	Skip to main content
+Asosiy shikoyat va bemorning oʻz soʻzlari.	Основная жалоба и слова самого пациента.	Main complaint and the patient's own words.
+Avval hayot uchun xavfli belgilar tekshiriladi. Bittasi boʻlsa, darhol 103.	Сначала проверяются опасные для жизни признаки. Если есть хотя бы один — сразу 103.	Life-threatening signs are checked first. If any is present — call 103 at once.
+Avval oilaviy poliklinikangizga murojaat qiling. Hayot xavf ostida boʻlsa —	Сначала обратитесь в свою семейную поликлинику. Если жизнь в опасности —	Contact your family polyclinic first. If a life is in danger —
+Ayol	Женщина	Female
+Barcha alomatlar	Все симптомы	All symptoms
+Barcha alomatlar va savollar	Все симптомы и вопросы	All symptoms and questions
+Barcha hududlar	Все регионы	All regions
+Barcha muhim harakatlar (kirish, eksport, oʻchirish) audit jurnaliga yoziladi.	Все важные действия (вход, экспорт, удаление) записываются в журнал аудита.	All important actions (sign-in, export, deletion) are written to an audit log.
+Barcha profillar, tekshiruvlar va dorilar oʻchiriladi. Bu amalni qaytarib boʻlmaydi.	Все профили, проверки и лекарства будут удалены. Это действие нельзя отменить.	All profiles, checks and medicines will be deleted. This cannot be undone.
+Barchasi	Все	All
+Bekor qilish	Отмена	Cancel
+Bel	Поясница	Lower back
+Bemor	Пациент	Patient
+Bemor ShifoYoʻl tekshiruvidan keyin sizga qisqa xulosa koʻrsatadi. Bu tashxis emas — bemor qanday belgilarni tasdiqlagani va qaysi darajada yoʻnaltirilgani haqidagi tuzilgan maʼlumot.	После проверки в ShifoYoʻl пациент покажет вам краткое заключение. Это не диагноз — это структурированные данные о том, какие признаки подтвердил пациент и на какой уровень он направлен.	After a ShifoYoʻl check the patient will show you a short summary. It is not a diagnosis — it is structured information on which signs the patient confirmed and what level of care they were directed to.
+Bemor huquqlari	Права пациента	Patient rights
+Bemor huquqlari va murojaat	Права пациента и обращения	Patient rights and appeals
+Bemor huquqlari va murojaat qilish tartibi	Права пациента и порядок обращения	Patient rights and how to appeal
+Bemor huquqlari va murojaat — ShifoYoʻl	Права пациента и обращения — ShifoYoʻl	Patient rights and appeals — ShifoYoʻl
+Bemor profili: yosh guruhi, jinsi, homiladorlik, surunkali kasalliklar.	Профиль пациента: возрастная группа, пол, беременность, хронические заболевания.	Patient profile: age group, sex, pregnancy, chronic diseases.
+Bemor xulosasi	Заключение пациента	Patient summary
+Bemor xulosasi va klinik asos	Заключение пациента и клиническая основа	Patient summary and clinical basis
+Bemorning huquqlari (Qonunning 24-moddasi)	Права пациента (статья 24 Закона)	Patient rights (Article 24 of the Law)
+Bemorning huquqlari «Fuqarolar sogʻligʻini saqlash toʻgʻrisida»gi Qonunda (29.08.1996, 265-I-son) batafsil belgilangan. Quyida ularning qisqa bayoni va huquqingiz buzilganda qayerga murojaat qilish mumkinligi keltirilgan.	Права пациента подробно установлены Законом «Об охране здоровья граждан» (29.08.1996, № 265-I). Ниже — их краткое изложение и куда обращаться, если ваши права нарушены.	Patient rights are set out in detail in the Law "On Protection of Citizens' Health" (29.08.1996, No. 265-I). Below is a short summary and where to turn if your rights are violated.
+Beshta yoʻnaltirish darajasi	Пять уровней направления	Five levels of care
+Bilim bazasi versiyasi:	Версия базы знаний:	Knowledge base version:
+Bilmayman	Не знаю	Don't know
+Bir necha savol	Несколько вопросов	A few questions
+Birinchisini boshlang	начните первую	start your first one
+Bittasi boʻlsa ham bosing — keyingi savollarga oʻtmaymiz.	Нажмите, даже если есть только один, — дальше вопросов не будет.	Tap even if only one applies — we will skip the remaining questions.
+Bola	Ребёнок	Child
+Bola va keksa ota-onangiz uchun alohida profil	Отдельный профиль для ребёнка и пожилых родителей	A separate profile for your child or elderly parents
+Bola yoki keksa ota-onangiz uchun alohida profil: yosh, kasalliklar va tarix har biriga alohida saqlanadi.	Отдельный профиль для ребёнка или пожилых родителей: возраст, заболевания и история хранятся для каждого отдельно.	A separate profile for your child or elderly parents: age, conditions and history are kept separately for each.
+Bosh	Голова	Head
+Bosh sahifa	Главная	Home
+Boshlash	Начать	Start
+Boshqa	Другое	Other
+Boshqa odam	Другой человек	Someone else
+Boshqa odam uchun	Для другого человека	For someone else
+Boshqa odam uchun tekshiruv oʻtkazganda uning roziligini oling. Hisob maʼlumotlaringizni hech kimga bermang.	Проводя проверку для другого человека, получите его согласие. Никому не передавайте данные своей учётной записи.	When checking for someone else, get their consent. Never share your account details.
+Boshqarish	Управлять	Manage
+Bosqichlar	Этапы	Steps
+Boʻlimlar	Разделы	Sections
+Bu sinov murojaati, yigirma belgidan uzun.	Это тестовое обращение длиной более двадцати символов.	This is a test appeal longer than twenty characters.
+Bu tashxis emas.	Это не диагноз.	This is not a diagnosis.
+Bu umumiy maʼlumot. Oʻzingizga mos tavsiya olish uchun	Это общая информация. Чтобы получить рекомендацию для себя,	This is general information. To get advice for your situation,
+Bugun hech bir tumanda odatdagidan keskin koʻp murojaat kuzatilmadi.	Сегодня ни в одном районе не наблюдалось резкого роста обращений.	No district shows an unusual spike in requests today.
+Bugungi dorilar	Лекарства на сегодня	Today's medicines
+Bularning hech biri yoʻq	Ничего из этого нет	None of these
+Butun tana	Всё тело	Whole body
+Cheklovlar	Ограничения	Limitations
+Chiqish	Выйти	Sign out
+Chop etish	Печать	Print
+DEMO	ДЕМО	DEMO
+DMED bilan birga	Вместе с DMED	Working with DMED
+DMED orqali qabulga yozilish	Записаться на приём через DMED	Book an appointment via DMED
+DMED va FHIR	DMED и FHIR	DMED and FHIR
+DMED va Raqamli sogʻliqni saqlash platformasi	DMED и Платформа цифрового здравоохранения	DMED and the Digital Health Platform
+DMED — qabulga yozilish, elektron karta va retseptlar tizimi. ShifoYoʻl esa undan	DMED — система записи на приём, электронной карты и рецептов. А ShifoYoʻl — это	DMED is the system for appointments, electronic records and prescriptions. ShifoYoʻl is the
+DMED, OneID va FHIR integratsiyasi	Интеграция с DMED, OneID и FHIR	DMED, OneID and FHIR integration
+Daraja	Уровень	Level
+Darhol 103 ga qoʻngʻiroq qiling, agar savolga javob «ha» boʻlsa:	Звоните 103 немедленно, если ответ на вопрос «да»:	Call 103 immediately if the answer to any of these is "yes":
+Darhol 103 ga qoʻngʻiroq qiling, agar:	Звоните 103 немедленно, если:	Call 103 immediately if:
+Davlat tizimlari bilan integratsiya	Интеграция с государственными системами	Integration with government systems
+Davlat tizimlari bilan ulanish	Подключение к государственным системам	Connecting to government systems
+Davom etish	Продолжить	Continue
+Davom etish uchun bemor, yosh va jinsni tanlang.	Чтобы продолжить, выберите пациента, возраст и пол.	To continue, choose the patient, age and sex.
+Demo rejim: haqiqiy OneID kaliti olinguncha sinov sahifasi ochiladi.	Демо-режим: пока нет реального ключа OneID, открывается тестовая страница.	Demo mode: a test page opens until a real OneID key is issued.
+Doimiy ichadigan dorilar	Постоянно принимаемые лекарства	Regular medicines
+Dori dozalari va davolash buyurilmaydi.	Дозировки и лечение не назначаются.	No doses or treatments are prescribed.
+Dori eslatmalari	Напоминания о лекарствах	Medicine reminders
+Dori eslatmasi	Напоминание о лекарстве	Medicine reminder
+Dori eslatmasi yoʻq.	Напоминаний нет.	No reminders.
+Dori nomi	Название лекарства	Medicine name
+Dorilar	Лекарства	Medicines
+Dorilar — ShifoYoʻl	Лекарства — ShifoYoʻl	Medicines — ShifoYoʻl
+Doza	Доза	Dose
+Eng koʻp nima bezovta qilyapti?	Что беспокоит больше всего?	What bothers you most?
+Eng koʻpi 10 ta profil. Boshqa odam uchun maʼlumot kiritayotganda uning (yoki vasiysining) roziligini oling.	Не более 10 профилей. Вводя данные другого человека, получите его согласие (или согласие опекуна).	Up to 10 profiles. When entering someone else's data, get their (or their guardian's) consent.
+Erkak	Мужчина	Male
+Erkin matndan alomatni aniqlash (lotin, kirill, rus)	Определение симптома по свободному тексту (латиница, кириллица, русский)	Detect the symptom from free text (Latin, Cyrillic, Russian)
+Eslatmalar	Напоминания	Reminders
+Faol sessiyalar	Активные сеансы	Active sessions
+Faqat sizga yoʻnaltirish berish, tarixingizni koʻrsatish va eslatmalar uchun. Reklama yoki uchinchi shaxslarga berish uchun ishlatilmaydi.	Только для того, чтобы дать вам направление, показать историю и напоминания. Не используются для рекламы и не передаются третьим лицам.	Only to give you advice, show your history and send reminders. Never used for advertising or shared with third parties.
+Faqat sizga. Hamshira panelida faqat anonim, umumlashtirilgan raqamlar koʻrinadi va faqat siz rozilik bergan boʻlsangiz.	Только вам. В панели медсестры видны лишь анонимные обобщённые цифры и только с вашего согласия.	Only you. The nurse dashboard shows only anonymous, aggregated numbers, and only if you consented.
+Farzandim	Мой ребёнок	My child
+Fikringiz uchun rahmat.	Спасибо за отзыв.	Thank you for your feedback.
+Foydalanish shartlari	Условия использования	Terms of use
+Foydalanish shartlari — ShifoYoʻl	Условия использования — ShifoYoʻl	Terms of use — ShifoYoʻl
+Foydalanuvchi majburiyatlari	Обязанности пользователя	User responsibilities
+Foydalanuvchilar	Пользователи	Users
+Foydali deb baholangan	Оценено как полезное	Rated helpful
+Fuqarolar uchun	Гражданам	For citizens
+Ha	Да	Yes
+Ha. Tekshiruv telefoningizda hisoblanadi, sayt bir marta ochilgandan keyin internetsiz ham ishlaydi.	Да. Проверка рассчитывается на вашем телефоне; после первого открытия сайт работает и без интернета.	Yes. The check is computed on your phone; after the first visit the site works offline.
+Hali eslatma yoʻq.	Напоминаний пока нет.	No reminders yet.
+Hali hech qayerga bormadim	Пока никуда не обращался	I haven't gone anywhere yet
+Hali murojaat yoʻq. Shikoyat, taklif yoki savolingiz boʻlsa,	Обращений пока нет. Если у вас есть жалоба, предложение или вопрос,	No appeals yet. If you have a complaint, suggestion or question,
+Hali tekshiruv yoʻq.	Проверок пока нет.	No checks yet.
+Hamkorlar uchun	Партнёрам	For partners
+Hamkorlar uchun — ShifoYoʻl	Партнёрам — ShifoYoʻl	For partners — ShifoYoʻl
+Hamkorlik boʻyicha	По вопросам сотрудничества	For partnership enquiries
+Hammasi	Все	All
+Hamshira	Медсестра	Nurse
+Hamshira paneli	Панель медсестры	Nurse dashboard
+Hamshira paneli — ShifoYoʻl	Панель медсестры — ShifoYoʻl	Nurse dashboard — ShifoYoʻl
+Har bir alomat boʻyicha: qachon darhol 103 ga qoʻngʻiroq qilish, qachon shifokorga borish va uyda nima qilish mumkin.	По каждому симптому: когда сразу звонить 103, когда идти к врачу и что можно сделать дома.	For each symptom: when to call 103 at once, when to see a doctor and what you can do at home.
+Har bir fuqaro sogʻligʻi holati, tashxis, davolash usullari, ularning xavfi va natijalari haqida maʼlumot olish, shuningdek tibbiy hujjatlardan koʻchirma olish huquqiga ega. Tibbiy hujjatlardagi maʼlumotlar shifokorlik siri hisoblanadi.	Каждый гражданин вправе получать информацию о состоянии здоровья, диагнозе, методах лечения, их рисках и результатах, а также выписки из медицинских документов. Сведения в медицинских документах составляют врачебную тайну.	Every citizen has the right to information about their health, diagnosis, treatment options, their risks and results, and to extracts from medical records. Information in medical records is a medical secret.
+Har bir savolga javob:	Ответ на каждый вопрос:	Answer to each question:
+Hayot xavf ostida	Жизнь в опасности	Life in danger
+Hayot xavf ostida boʻlsa	Если жизнь в опасности	If a life is in danger
+Himoya choralari	Меры защиты	Safeguards
+Hisob: telefon raqami yoki OneID identifikatori (qaytarib boʻlmaydigan kalitli xesh koʻrinishida), ism, parol xeshi.	Учётная запись: номер телефона или идентификатор OneID (в виде необратимого хеша с ключом), имя, хеш пароля.	Account: phone number or OneID identifier (as an irreversible keyed hash), name, password hash.
+Hisobni butunlay oʻchirish	Удалить учётную запись полностью	Delete account permanently
+Hisobni oʻchirish	Удалить учётную запись	Delete account
+Holat	Статус	Status
+Homilador	Беременна	Pregnant
+Homilador yoki ehtimoli bor	Беременна или возможно беременна	Pregnant or may be pregnant
+Homiladorlik	Беременность	Pregnancy
+Hozir nima qilish kerak	Что делать сейчас	What to do now
+Hudud (ixtiyoriy — tumandagi holatni kuzatish uchun)	Регион (необязательно — для наблюдения за ситуацией в районе)	Region (optional — helps monitor the district)
+Huquqingiz buzilsa: murojaat kanallari	Если ваши права нарушены: куда обращаться	If your rights are violated: where to appeal
+Huquqini himoya qilish uchun advokat yoki boshqa qonuniy vakilni jalb qilish.	Привлечь адвоката или иного законного представителя для защиты своих прав.	Engage a lawyer or other legal representative to protect their rights.
+Huquqlaringiz va shikoyat qilish tartibi	Ваши права и порядок подачи жалобы	Your rights and how to complain
+Internet sust boʻlsa ishlaydimi?	Работает ли при слабом интернете?	Does it work with a weak connection?
+Ishonch telefoni, kecha-kunduz. Vazirlik:	Телефон доверия, круглосуточно. Министерство:	Hotline, 24/7. Ministry:
+Ishonch va xavfsizlik	Доверие и безопасность	Trust and safety
+Ism	Имя	Name
+Ismingiz	Ваше имя	Your name
+Ixtiyoriy tibbiy sugʻurta doirasida tibbiy va boshqa xizmatlardan foydalanish.	Пользоваться медицинскими и иными услугами в рамках добровольного медицинского страхования.	Use medical and other services under voluntary health insurance.
+Ixtiyoriy. Anonim statistika (alomat turi, tuman) tumandagi kasalliklar tarqalishini kuzatish uchun ishlatilishiga roziman.	Необязательно. Согласен(на), чтобы анонимная статистика (тип симптома, район) использовалась для наблюдения за заболеваемостью в районе.	Optional. I agree that anonymous statistics (symptom type, district) may be used to monitor illness in the district.
+Ixtiyoriy. Anonim statistika uchun roziman.	Необязательно. Согласен(на) на анонимную статистику.	Optional. I agree to anonymous statistics.
+Izoh	Примечание	Note
+JSON + FHIR formatida yuklab olish	Скачать в формате JSON + FHIR	Download as JSON + FHIR
+Jami	Всего	Total
+Jami murojaat	Всего обращений	Total requests
+Jami:	Всего:	Total:
+Jarohat	Травма	Injury
+Javob	Ответ	Answer
+Javob berildi	Дан ответ	Answered
+Javob kutilmoqda	Ожидается ответ	Awaiting reply
+Javoblar boʻyicha keyingi savol yoki yoʻnaltirish	Следующий вопрос или направление по ответам	Next question or care level based on the answers
+Jinsi	Пол	Sex
+Joriy parol	Текущий пароль	Current password
+Juda katta shrift	Очень крупный шрифт	Extra large text
+KUCHLI	СИЛЬНЫЙ	HIGH
+Kabinet	Кабинет	Account
+Kabinet — ShifoYoʻl	Кабинет — ShifoYoʻl	Account — ShifoYoʻl
+Kabinetda ochish	Открыть в кабинете	Open in your account
+Kabinetda oila aʼzolari profillari, tekshiruvlar tarixi va dori eslatmalari saqlanadi.	В кабинете хранятся профили членов семьи, история проверок и напоминания о лекарствах.	Your account keeps family profiles, check history and medicine reminders.
+Kamida 8 belgi	Не менее 8 символов	At least 8 characters
+Kamida 8 belgi. Boshqa qurilmalardagi sessiyalar yopiladi.	Не менее 8 символов. Сеансы на других устройствах будут закрыты.	At least 8 characters. Sessions on other devices will be signed out.
+Kamida 8 belgi. Oddiy parollardan (12345678) foydalanmang.	Не менее 8 символов. Не используйте простые пароли (12345678).	At least 8 characters. Avoid simple passwords (12345678).
+Kanal	Канал	Channel
+Katta shrift	Крупный шрифт	Large text
+Kerak emas	Не нужно	No thanks
+Keyingi holat	Что было дальше	What happened next
+Kim boʻladi	Кем приходится	Relationship
+Kim uchun	Для кого	For whom
+Kim uchun tekshiryapsiz?	Для кого проводится проверка?	Who is this check for?
+Kirgan boʻlsangiz, oila aʼzolari profillari va natijalar saqlanadi.	Если вы войдёте, профили членов семьи и результаты будут сохранены.	If you sign in, family profiles and results are saved.
+Kirish	Вход	Sign in
+Kirish OAuth 2.0 orqali:	Вход через OAuth 2.0:	Sign-in via OAuth 2.0:
+Kirish usuli	Способ входа	Sign-in method
+Kirish — ShifoYoʻl	Вход — ShifoYoʻl	Sign in — ShifoYoʻl
+Kirishdan oldingi tekshiruvni saqlaysizmi?	Сохранить проверку, сделанную до входа?	Save the check you did before signing in?
+Kirsangiz, bu tekshiruv kabinetingizga saqlanadi va 24 soatdan keyin ahvolingizni soʻraymiz.	Если вы войдёте, проверка сохранится в кабинете, а через 24 часа мы спросим о вашем самочувствии.	If you sign in, this check is saved to your account and we will ask how you are after 24 hours.
+Klinik asos	Клиническая основа	Clinical basis
+Klinik xavfsizlik	Клиническая безопасность	Clinical safety
+Klinik xavfsizlik qoidalari	Правила клинической безопасности	Clinical safety rules
+Kod olish	Получить код	Get code
+Kodni qayta yuborish	Отправить код повторно	Resend code
+Kodni qayta yuborish (	Отправить код повторно (	Resend code (
+Kontrast	Контраст	Contrast
+Kontrast:	Контраст:	Contrast:
+Koʻkrak	Грудь	Chest
+Koʻp soʻraladigan savollar	Частые вопросы	Frequently asked questions
+Koʻrib chiqilmoqda	На рассмотрении	Under review
+Koʻrsatilmagan	Не указано	Not specified
+Koʻrsatish	Показать	Show
+Yashirish	Скрыть	Hide
+Kunlar boʻyicha	По дням	By day
+Kunlik murojaatlar	Обращения по дням	Daily requests
+Loyiha haqida	О проекте	About
+Loyiha haqida — ShifoYoʻl	О проекте — ShifoYoʻl	About — ShifoYoʻl
+MAXFIYLIK	ПРИВАТНОСТЬ	PRIVACY
+Majburiy.	Обязательно.	Required.
+Manbalar	Источники	Sources
+Manzil	Адрес	Address
+Manzil notoʻgʻri yoki sahifa koʻchirilgan.	Адрес неверный или страница перемещена.	The address is wrong or the page has moved.
+Masalan: 08:00, 14:00, 20:00	Например: 08:00, 14:00, 20:00	For example: 08:00, 14:00, 20:00
+Masalan: Metformin	Например: Метформин	For example: Metformin
+Masalan: Qarshi shahar 1-son oilaviy poliklinikasi	Например: Семейная поликлиника № 1 г. Карши	For example: Qarshi city family polyclinic No. 1
+Masalan: kechadan beri boshim ogʻriyapti, isitmam 38	Например: со вчерашнего дня болит голова, температура 38	For example: headache since yesterday, temperature 38
+Masalan: penitsillin, yongʻoq	Например: пенициллин, орехи	For example: penicillin, nuts
+Maxfiylik siyosati	Политика конфиденциальности	Privacy policy
+Maxfiylik siyosati — ShifoYoʻl	Политика конфиденциальности — ShifoYoʻl	Privacy policy — ShifoYoʻl
+Maʼlumot	Информация	Information
+Maʼlumot olish huquqi (25-modda)	Право на информацию (статья 25)	Right to information (Article 25)
+Maʼlumot yoʻq	Нет данных	No data
+Maʼlumotlar nima uchun ishlatiladi	Для чего используются данные	How the data is used
+Maʼlumotlar shifrlanadi	Данные шифруются	Data is encrypted
+Maʼlumotlarim	Мои данные	My data
+Maʼlumotlarim kimga koʻrinadi?	Кому видны мои данные?	Who can see my data?
+Men	Я	Me
+Menga nima boʻldi, qayerga borishim kerak?	Что со мной и куда мне идти?	What is wrong and where should I go?
+Mening joylashuvim boʻyicha saralash	Сортировать по моему местоположению	Sort by my location
+Joylashuvni yangilash	Обновить местоположение	Update location
+Menyu	Меню	Menu
+Mobile-ID, ERI yoki login (id.egov.uz)	Mobile-ID, ЭЦП или логин (id.egov.uz)	Mobile-ID, e-signature or login (id.egov.uz)
+Muammo	Проблема	Problem
+Muassasa (ixtiyoriy)	Учреждение (необязательно)	Facility (optional)
+Muassasalar	Учреждения	Facilities
+Muassasalar, joylashuv boʻyicha saralangan	Учреждения, отсортированные по местоположению	Facilities sorted by location
+Muddat	Срок	Timeframe
+Murojaat kanallari	Куда обращаться	Appeal channels
+Murojaat matni	Текст обращения	Your message
+Murojaat qilgani, sogʻligʻi holati, tashxis va davolash jarayonidagi maʼlumotlarning sir saqlanishi.	Сохранение в тайне факта обращения, состояния здоровья, диагноза и сведений, полученных при обследовании и лечении.	Confidentiality of the fact of seeking care, health status, diagnosis and information obtained during examination and treatment.
+Murojaat turi	Тип обращения	Type of appeal
+Murojaat yoʻq	Обращений нет	No appeals
+Murojaatingiz qabul qilindi. Raqami:	Ваше обращение принято. Номер:	Your appeal has been received. Number:
+Murojaatlar	Обращения	Appeals
+Murojaatlarim	Мои обращения	My appeals
+Murojaatlarim — ShifoYoʻl	Мои обращения — ShifoYoʻl	My appeals — ShifoYoʻl
+Murojaatni koʻrib chiqish uchun shaxsiy maʼlumotlarim	Я согласен(на), что мои персональные данные для рассмотрения обращения будут обрабатываться согласно	I agree that my personal data may be processed to review my appeal in line with the
+Mutaxassis	Специалист	Specialist
+Namuna roʻyxat: pilot boshlanishidan oldin tuman sogʻliqni saqlash boʻlimidan olingan haqiqiy manzil va ish vaqtlari bilan almashtiriladi.	Список-образец: до начала пилота будет заменён реальными адресами и часами работы из районного отдела здравоохранения.	Sample list: before the pilot it will be replaced with real addresses and hours from the district health department.
+Natija sahifasida bemorga DMED orqali qabulga yozilish havolasi beriladi.	На странице результата пациент получает ссылку для записи на приём через DMED.	The result page gives the patient a link to book an appointment via DMED.
+Natija tanlangan profil maʼlumotlari (yosh, jins, kasalliklar) asosida qayta hisoblanadi.	Результат будет пересчитан по данным выбранного профиля (возраст, пол, заболевания).	The result is recalculated using the chosen profile (age, sex, conditions).
+Natijani saqlamoqchimisiz?	Хотите сохранить результат?	Want to save the result?
+Nega shunday tavsiya:	Почему такая рекомендация:	Why this advice:
+Nima bezovta qilyapti?	Что вас беспокоит?	What is bothering you?
+Nima qilmoqchisiz?	Что вы хотите сделать?	What would you like to do?
+Node.js, Express, SQLite; sogʻliq maʼlumotlari AES-256-GCM bilan shifrlanadi; parollar scrypt bilan xeshlanadi; kirish OneID (OAuth 2.0) yoki SMS bilan tasdiqlangan telefon orqali; eksport HL7 FHIR R5 formatida.	Node.js, Express, SQLite; медицинские данные шифруются AES-256-GCM; пароли хешируются scrypt; вход через OneID (OAuth 2.0) или телефон, подтверждённый по SMS; экспорт в формате HL7 FHIR R5.	Node.js, Express, SQLite; health data encrypted with AES-256-GCM; passwords hashed with scrypt; sign-in via OneID (OAuth 2.0) or an SMS-verified phone; export in HL7 FHIR R5.
+Nusxa olish	Копировать	Copy
+ODDIY	ОБЫЧНЫЙ	NORMAL
+Ochiq API	Открытый API	Open API
+Oddiy foydalanuvchi	Обычный пользователь	Regular user
+Oddiy shrift	Обычный шрифт	Normal text
+Oila aʼzolari	Члены семьи	Family members
+Oila aʼzolari — ShifoYoʻl	Члены семьи — ShifoYoʻl	Family members — ShifoYoʻl
+Oila aʼzolari, tarix, dori eslatmalari	Члены семьи, история, напоминания о лекарствах	Family, history, medicine reminders
+Oila aʼzosini qoʻshish	Добавить члена семьи	Add a family member
+Oilaviy poliklinika va qabulxonalar manzili	Адреса семейных поликлиник и приёмных отделений	Family polyclinics and emergency departments
+Oilaviy shifokorga yozilish	Запись к семейному врачу	Booking a family doctor
+OneID operatori bilan shartnomadan keyin beriladi.	выдаются после договора с оператором OneID.	are issued after a contract with the OneID operator.
+OneID orqali kirish	Войти через OneID	Sign in with OneID
+OneID (id.egov.uz) orqali yoki telefon raqamingiz va parol bilan. Telefon raqami SMS kod bilan tasdiqlanadi.	Через OneID (id.egov.uz) или по номеру телефона и паролю. Номер подтверждается SMS-кодом.	With OneID (id.egov.uz) or your phone number and password. The number is confirmed by an SMS code.
+Ota-onam	Мои родители	My parent
+Ovoz bilan aytish	Сказать голосом	Speak instead
+Oxirgi 14 kun	Последние 14 дней	Last 14 days
+Oxirgi 30 kun	Последние 30 дней	Last 30 days
+Oxirgi 7 kun	Последние 7 дней	Last 7 days
+Oxirgi 90 kun	Последние 90 дней	Last 90 days
+Oʻchirish	Удалить	Delete
+Oʻz huquq va burchlari, sogʻligʻi holati haqida maʼlumot olish hamda bu maʼlumotni olishi mumkin boʻlgan shaxslarni tanlash.	Получать информацию о своих правах, обязанностях и состоянии здоровья, а также выбирать лиц, которым она может сообщаться.	Receive information on their rights, duties and health, and choose who else may receive it.
+Oʻz iltimosiga koʻra boshqa mutaxassislar bilan konsilium oʻtkazish va maslahat olish.	По своей просьбе получить консилиум и консультацию других специалистов.	At their request, obtain a consultation or case conference with other specialists.
+Oʻz soʻzingiz bilan yozing, ayting yoki tana xaritasidan tanlang.	Напишите своими словами, скажите голосом или выберите на карте тела.	Type in your own words, speak, or pick on the body map.
+Oʻz soʻzingiz bilan yozing: «qornim ogʻriyapti»	Напишите своими словами: «болит живот»	Describe it in your own words: "my stomach hurts"
+Oʻzbekiston Respublikasi Konstitutsiyasi — tibbiy yordam huquqi	Конституция Республики Узбекистан — право на медицинскую помощь	Constitution of the Republic of Uzbekistan — right to medical care
+Oʻzbekiston Respublikasi Konstitutsiyasining 48-moddasiga koʻra,	Согласно статье 48 Конституции Республики Узбекистан,	Under Article 48 of the Constitution of the Republic of Uzbekistan,
+Oʻzim uchun	Для себя	For myself
+Oʻzimni yaxshi his qilyapman	Чувствую себя хорошо	I feel well
+Oʻzingiz yoki oila aʼzongiz uchun 1–2 daqiqada	Для себя или члена семьи за 1–2 минуты	For yourself or a family member in 1–2 minutes
+Parol	Пароль	Password
+Parolingiz	Ваш пароль	Your password
+Parollar scrypt bilan xeshlanadi; 5 ta notoʻgʻri urinishdan keyin kirish 15 daqiqaga bloklanadi.	Пароли хешируются scrypt; после 5 неудачных попыток вход блокируется на 15 минут.	Passwords are hashed with scrypt; after 5 failed attempts sign-in is locked for 15 minutes.
+Parolni tiklash	Восстановление пароля	Reset password
+Parolni tiklash — ShifoYoʻl	Восстановление пароля — ShifoYoʻl	Reset password — ShifoYoʻl
+Parolni unutdingizmi?	Забыли пароль?	Forgot your password?
+Parolni yangilash	Обновить пароль	Update password
+Parol oʻrnatish	Установить пароль	Set a password
+Platformaga ulanish OAuth 2.0 + PKCE orqali rejalashtirilgan; integratsiya platforma operatori bilan kelishuvdan keyin yoqiladi.	Подключение к платформе планируется через OAuth 2.0 + PKCE; интеграция включается после соглашения с оператором платформы.	Connection to the platform is planned via OAuth 2.0 + PKCE; it is enabled after an agreement with the platform operator.
+Poliklinika yoki shifoxonaning bosh shifokoriga yozma yoki ogʻzaki murojaat. Koʻp masalalar shu bosqichda hal boʻladi.	Письменное или устное обращение к главному врачу поликлиники или больницы. Многие вопросы решаются на этом этапе.	A written or verbal appeal to the chief physician of the polyclinic or hospital. Many issues are resolved at this stage.
+Profillar: ism, tugʻilgan sana, jins, hudud, surunkali kasalliklar, allergiya va dorilar —	Профили: имя, дата рождения, пол, регион, хронические заболевания, аллергии и лекарства —	Profiles: name, date of birth, sex, region, chronic diseases, allergies and medicines —
+Profilsiz, tarixga saqlanmaydi	Без профиля, не сохраняется в истории	No profile, not saved to history
+Qachon	Когда	When
+Qachon 103, qachon shifokorga	Когда 103, когда к врачу	When to call 103, when to see a doctor
+Qachon 103, qachon shifokorga, uyda nima qilish	Когда 103, когда к врачу, что делать дома	When to call 103, when to see a doctor, what to do at home
+Qachon, qayerga, qaysi mutaxassisga va qaysi holatda 103 ga qoʻngʻiroq qilish kerak.	Когда, куда, к какому специалисту и в каком случае звонить 103.	When, where, which specialist, and when to call 103.
+Qanday ishlaydi	Как это работает	How it works
+Qanday kiraman?	Как войти?	How do I sign in?
+Qanday maʼlumotlar yigʻiladi	Какие данные собираются	What data is collected
+Qaror qoidalar asosida	Решение — по правилам	Rule-based decisions
+Qaror qoidalar asosida qabul qilinadi; til modeli (agar ulangan boʻlsa) faqat erkin matnni tushunishga yordam beradi va xavf darajasini pasaytira olmaydi.	Решение принимается по правилам; языковая модель (если подключена) лишь помогает понять свободный текст и не может понизить уровень риска.	Decisions are made by rules; a language model (if connected) only helps understand free text and cannot lower the risk level.
+Qayerda hal boʻladi	Где решается	Where it is handled
+Qayerga	Куда	Where
+Qayerga va qanchalik tez borish kerak	Куда и как срочно обращаться	Where to go and how soon
+Qaysi muammoni hal qiladi	Какую проблему решает	What problem it solves
+Qaysi shifokorga va qachon borishni bilib oling	Узнайте, к какому врачу и когда идти	Find out which doctor to see and when
+Qaysi mutaxassis	Какой специалист	Which specialist
+Qaytadan tekshirish	Проверить заново	Check again
+Qishloq oilaviy poliklinikasi (namuna)	Сельская семейная поликлиника (образец)	Rural family polyclinic (sample)
+Qishloqda yashovchi odam qaysi alomat bilan qaysi shifokorga borishni va xavfli belgini oddiy holatdan qanday ajratishni har doim ham bilmaydi. Natijada yo kasallik kechiktiriladi, yo odam keraksiz ravishda viloyat markaziga boradi.	Сельский житель не всегда знает, к какому врачу идти с тем или иным симптомом и как отличить опасный признак от обычного состояния. В итоге либо болезнь запускают, либо человек без нужды едет в областной центр.	People in rural areas do not always know which doctor to see for a symptom or how to tell a danger sign from something minor. As a result, illness is either delayed or people travel to the regional centre unnecessarily.
+Qizil nuqta — shu kuni 103 ga yoʻnaltirilgan murojaat boʻlgan.	Красная точка — в этот день было направление в 103.	Red dot — a referral to 103 on that day.
+Qonun boʻyicha siz barcha maʼlumotlaringizni yuklab olishingiz va hisobni butunlay oʻchirishingiz mumkin.	По закону вы можете скачать все свои данные и полностью удалить учётную запись.	By law you can download all your data and delete your account completely.
+Qonunga koʻra, huquqlari buzilgan bemor yoki uning qonuniy vakili muassasa rahbariga, yuqori turuvchi organga yoki sudga shikoyat qilishi mumkin. Odatda quyidagi tartibda murojaat qilish tavsiya etiladi:	По закону пациент, чьи права нарушены, или его законный представитель может обратиться с жалобой к руководителю учреждения, в вышестоящий орган или в суд. Обычно рекомендуется такой порядок:	By law, a patient whose rights are violated, or their legal representative, may complain to the head of the facility, a higher authority or a court. The usual order is:
+Qorin	Живот	Abdomen
+Qoʻl-oyoq	Руки и ноги	Arms and legs
+Qoʻllanma	Справочник	Guide
+Qoʻllanma — ShifoYoʻl	Справочник — ShifoYoʻl	Guide — ShifoYoʻl
+Qoʻshish	Добавить	Add
+Quyidagilardan biri boʻlsa, hozir 103 ga qoʻngʻiroq qiling	Если есть что-либо из этого — звоните 103 сейчас	If any of these apply, call 103 now
+Rasmiy shikoyat uchun	Для официальной жалобы	For an official complaint
+Retsept va tahlil natijalari	Рецепты и результаты анализов	Prescriptions and test results
+Rolni oʻzgartirish	Изменить роль	Change role
+Rozilik berish	Дать согласие	Give consent
+Qaytarib olish	Отозвать	Withdraw
+Roziliklar	Согласия	Consents
+Roʻyxatdan oʻtdingiz. Endi	Вы зарегистрированы. Теперь	You are registered. Now
+Roʻyxatdan oʻtgan bemorlar xulosani	Зарегистрированные пациенты также могут скачать заключение в формате	Registered patients can also download the summary in
+Roʻyxatdan oʻtgan telefon raqamingizga SMS kod yuboramiz.	Мы отправим SMS-код на зарегистрированный номер.	We will send an SMS code to your registered number.
+Roʻyxatdan oʻtish	Регистрация	Register
+Roʻyxatdan oʻtish shartmi?	Нужно ли регистрироваться?	Do I need to register?
+Roʻyxatdan oʻtish — ShifoYoʻl	Регистрация — ShifoYoʻl	Register — ShifoYoʻl
+Roʻyxatdan oʻtmagan	Без регистрации	Not registered
+Roʻyxatdan oʻtmasdan ham ishlaydi	Работает и без регистрации	Works without registration
+SMS kod	SMS-код	SMS code
+SMS kod olish	Получить SMS-код	Get SMS code
+SMS provayder ulanmagan. Sinov kodi:	SMS-провайдер не подключён. Тестовый код:	SMS provider not connected. Test code:
+Sahifa topilmadi	Страница не найдена	Page not found
+Sanitariya-gigiyena talablariga mos sharoitda tekshiruvdan oʻtish, davolanish va parvarish olish.	Проходить обследование, лечение и уход в условиях, соответствующих санитарно-гигиеническим требованиям.	Be examined, treated and cared for in conditions meeting sanitary and hygiene standards.
+Saqlandi	Сохранено	Saved
+Saqlash	Сохранить	Save
+Savol	Вопрос	Question
+Savol ·	Вопрос ·	Question ·
+Savollar eng xavflisidan boshlanadi. Oʻrtacha 4–5 ta savol.	Вопросы начинаются с самых опасных. В среднем 4–5 вопросов.	Questions start with the most dangerous. 4–5 questions on average.
+Savollar eng xavflisidan boshlanadi; birinchi «Ha» javobi darajani belgilaydi.	Вопросы начинаются с самых опасных; первый ответ «Да» определяет уровень.	Questions start with the most dangerous; the first "Yes" sets the level.
+Sayt ochiq turganda eslatma ekranga chiqadi. Telefon yopiq boʻlsa ham eslatishi uchun «Kalendarga» tugmasi bilan telefon kalendariga qoʻshing.	Пока сайт открыт, напоминание появится на экране. Чтобы получать напоминания и при закрытом телефоне, добавьте их в календарь кнопкой «В календарь».	Reminders appear on screen while the site is open. To be reminded when the phone is locked, add them to your calendar with the "To calendar" button.
+Kalendarga	В календарь	To calendar
+Sayt sozlamalari	Настройки сайта	Site settings
+Sessiya cookie fayli faqat HTTPS orqali, JavaScript'ga koʻrinmaydigan holda saqlanadi.	Сеансовый cookie передаётся только по HTTPS и недоступен JavaScript.	The session cookie is sent only over HTTPS and is hidden from JavaScript.
+Shaxsiy kabinet	Личный кабинет	Personal account
+Shaxsiy kabinetga kirish	Вход в личный кабинет	Sign in to your account
+ShifoYoʻl DMED va boshqa davlat tizimlarining oʻrnini bosmaydi — ular uchun «oldingi eshik» boʻladi: bemorni toʻgʻri darajaga yoʻnaltiradi va tuzilgan xulosani standart formatda uzatadi.	ShifoYoʻl не заменяет DMED и другие государственные системы — он становится для них «входной дверью»: направляет пациента на нужный уровень и передаёт структурированное заключение в стандартном формате.	ShifoYoʻl does not replace DMED or other government systems — it is their "front door": it directs the patient to the right level and passes on a structured summary in a standard format.
+ShifoYoʻl bir necha savol beradi va oʻzbek tilida aniq yoʻl koʻrsatadi: uyda parvarish, oilaviy shifokor, shoshilinch qabulxona yoki 103.	ShifoYoʻl задаст несколько вопросов и подскажет, куда идти: уход дома, семейный врач, приёмное отделение или 103.	ShifoYoʻl asks a few questions and shows a clear path: home care, family doctor, emergency department or 103.
+ShifoYoʻl bosh sahifa	Главная ShifoYoʻl	ShifoYoʻl home
+ShifoYoʻl ham shu tamoyilga amal qiladi: kabinetingizdagi barcha maʼlumotlarni yuklab olishingiz va hisobni oʻchirishingiz mumkin (	ShifoYoʻl следует тому же принципу: вы можете скачать все данные из кабинета и удалить учётную запись (	ShifoYoʻl follows the same principle: you can download everything in your account and delete it (
+ShifoYoʻl orqali murojaat	Обращение через ShifoYoʻl	Appeal through ShifoYoʻl
+ShifoYoʻl tashxis qoʻyadimi?	Ставит ли ShifoYoʻl диагноз?	Does ShifoYoʻl diagnose?
+ShifoYoʻl tibbiy maslahat yoki shifokor koʻrigi oʻrnini bosmaydi. Hayot xavf ostida boʻlsa, ilovani kutmasdan 103 ga qoʻngʻiroq qiling.	ShifoYoʻl не заменяет консультацию или осмотр врача. Если жизнь в опасности, не ждите — звоните 103.	ShifoYoʻl does not replace medical advice or an examination. If a life is in danger, don't wait — call 103.
+ShifoYoʻl — Zakovat Hackaton (“Sogʻliq va farovonlik” yoʻnalishi) uchun yaratilgan tibbiy yoʻnaltirish xizmati.	ShifoYoʻl — сервис медицинской навигации, созданный для Zakovat Hackaton (направление «Здоровье и благополучие»).	ShifoYoʻl is a care navigation service built for the Zakovat Hackathon ("Health and Well-being" track).
+Shifokor buyurgan dori va vaqtni kiriting. ShifoYoʻl dori tavsiya qilmaydi.	Введите лекарство и время, назначенные врачом. ShifoYoʻl не рекомендует лекарства.	Enter the medicine and times your doctor prescribed. ShifoYoʻl does not recommend medicines.
+Shifokor buyurgan dorilarni vaqtida iching	Принимайте назначенные лекарства вовремя	Take prescribed medicines on time
+Shifokor uchun xulosa	Заключение для врача	Summary for the doctor
+Shifokor uchun xulosa HL7 FHIR formatida — Raqamli sogʻliqni saqlash platformasi bilan bir xil standart.	Заключение для врача в формате HL7 FHIR — тот же стандарт, что и у Платформы цифрового здравоохранения.	The doctor's summary is in HL7 FHIR — the same standard as the Digital Health Platform.
+Shifokorga bordim	Был(а) у врача	I saw a doctor
+Shifokorga koʻrsatish uchun xulosa	Заключение для врача	Summary to show your doctor
+Shifokorlar uchun	Врачам	For doctors
+Shifokorlar uchun — ShifoYoʻl	Врачам — ShifoYoʻl	For doctors — ShifoYoʻl
+Shifokorni va davolash-profilaktika muassasasini erkin tanlash.	Свободно выбирать врача и лечебно-профилактическое учреждение.	Freely choose a doctor and a healthcare facility.
+Shifoxonalar	Больницы	Facilities
+Shifoxonalar roʻyxati namuna boʻlishi mumkin — har doim qoʻngʻiroq qilib aniqlang.	Список больниц может быть образцом — всегда уточняйте по телефону.	The facility list may be a sample — always call to confirm.
+Shifoxonalar — ShifoYoʻl	Больницы — ShifoYoʻl	Facilities — ShifoYoʻl
+Shikoyat	Жалоба	Complaint
+Shikoyatlar	Жалобы	Complaints
+Shkala Infermedica'ning 5 bosqichli triaj darajalariga, savollar tartibi NHS Pathways yondashuviga (alomat guruhi → farqlovchi savollar → yoʻnaltirish) mos.	Шкала соответствует 5-уровневой сортировке Infermedica, порядок вопросов — подходу NHS Pathways (группа симптомов → уточняющие вопросы → направление).	The scale follows Infermedica's 5-level triage; the question order follows NHS Pathways (symptom group → discriminating questions → disposition).
+Shoshilinch	Срочно	Urgent
+Shoshilinch (4–5)	Срочные (4–5)	Urgent (4–5)
+Shrift oʻlchami	Размер шрифта	Text size
+Shrift:	Шрифт:	Text:
+Shu alomat boʻyicha tekshiruv	Проверка по этому симптому	Check this symptom
+Siz kiritgan javoblar asosida qayerga va qanchalik tez murojaat qilishni tavsiya qiladi. Natija sizning javoblaringizga bogʻliq; javoblar toʻliq va toʻgʻri boʻlishi kerak.	По вашим ответам сервис рекомендует, куда и как срочно обращаться. Результат зависит от ваших ответов; они должны быть полными и точными.	Based on your answers it recommends where to go and how soon. The result depends on your answers, so they must be complete and accurate.
+Siz shu yerdasiz	Вы здесь	You are here
+Sizning huquqlaringiz	Ваши права	Your rights
+Sogʻligʻim haqidagi maʼlumotlar yoʻnaltirish berish uchun	Согласен(на), что данные о моём здоровье для выдачи направления будут храниться в зашифрованном виде согласно	I agree that my health data may be stored encrypted, to provide advice, in line with the
+Sogʻligʻingiz bezovta qilyaptimi? Qayerga va qanchalik tez borishni bilib oling	Беспокоит здоровье? Узнайте, куда и как срочно обращаться	Feeling unwell? Find out where to go and how soon
+Sogʻliq maʼlumotlari AES-256-GCM bilan shifrlanadi.	Медицинские данные шифруются AES-256-GCM.	Health data is encrypted with AES-256-GCM.
+Sogʻliq maʼlumotlari shifrlanadi	Медицинские данные шифруются	Health data is encrypted
+Sogʻliq maʼlumotlari shifrlangan holda saqlanadi va faqat sizga koʻrinadi.	Медицинские данные хранятся в зашифрованном виде и видны только вам.	Health data is stored encrypted and visible only to you.
+Sogʻliq maʼlumotlarini saqlash	Хранение медицинских данных	Storing health data
+Sogʻliqni saqlash vazirligi — barcha raqamlar	Министерство здравоохранения — все номера	Ministry of Health — all phone numbers
+Sogʻliqqa yetkazilgan zarar qoplanishi yoki huquq buzilishi boʻyicha — sud orqali, advokat yoki qonuniy vakil bilan.	О возмещении вреда здоровью или нарушении прав — через суд, с адвокатом или законным представителем.	For compensation of harm to health or a rights violation — through the courts, with a lawyer or legal representative.
+Sozlamalar	Настройки	Settings
+Sozlamalar — ShifoYoʻl	Настройки — ShifoYoʻl	Settings — ShifoYoʻl
+Soʻnggi tekshiruvlar	Последние проверки	Recent checks
+Surunkali kasalliklar	Хронические заболевания	Chronic diseases
+Tahrirlash	Изменить	Edit
+Taklif	Предложение	Suggestion
+Tana xaritasi	Карта тела	Body map
+Tanlang	Выберите	Choose
+Tanlanmagan	Не выбрано	Not selected
+Tarix	История	History
+Tasdiqlash	Подтвердить	Confirm
+Tashxis qoʻymaydi	Не ставит диагноз	Does not diagnose
+Tashxis qoʻymaydi va shifokor oʻrnini bosmaydi. Klinik mazmun pilotdan oldin shifokorlar tomonidan tasdiqlanadi. Hayot xavf ostida boʻlsa —	Не ставит диагноз и не заменяет врача. Клиническое содержание утверждается врачами до пилота. Если жизнь в опасности —	Does not diagnose or replace a doctor. Clinical content is approved by doctors before the pilot. If a life is in danger —
+Tavsiya darajasi va uning sababi (qaysi javob qarorni belgilagan).	Уровень рекомендации и его причина (какой ответ определил решение).	The advice level and its reason (which answer decided it).
+Tavsiya foydali boʻldimi?	Была ли рекомендация полезной?	Was this advice helpful?
+Tavsiyada xato (shifokorlar uchun)	Ошибка в рекомендации (для врачей)	Error in the advice (for clinicians)
+Tavsiyada xato	Ошибка в рекомендации	Error in the advice
+Tekshirish	Проверить	Check
+Tekshiruv natijasi FHIR R5 formatida (avtorizatsiya bilan)	Результат проверки в формате FHIR R5 (с авторизацией)	Check result in FHIR R5 (authorised)
+Tekshiruv natijasi — ShifoYoʻl	Результат проверки — ShifoYoʻl	Check result — ShifoYoʻl
+Tekshiruvdan oʻtish	Пройти проверку	Take the check
+Tekshiruvlar	Проверки	Checks
+Tekshiruvlar tarixi	История проверок	Check history
+Tekshiruvlar — ShifoYoʻl	Проверки — ShifoYoʻl	Checks — ShifoYoʻl
+Tekshiruvlar: javoblar, natija va xulosa —	Проверки: ответы, результат и заключение —	Checks: answers, result and summary —
+Tekshiruvni kirmasdan ham oʻtkazishingiz mumkin:	Проверку можно пройти и без входа:	You can take the check without signing in:
+Tekshiruvni boshlash	Начать проверку	Start the check
+Telefon	Телефон	Phone
+Telefon raqami	Номер телефона	Phone number
+Telefon raqamini tasdiqlang	Подтвердите номер телефона	Confirm your phone number
+Yangi parol oʻrnatish	Установить новый пароль	Set a new password
+Telefon:	Телефон:	Phone:
+Teri	Кожа	Skin
+Texnologiya	Технологии	Technology
+Tez tanlash	Быстрый выбор	Quick pick
+Tez yordam brigadasi	Бригада скорой помощи	Ambulance crew
+Tez yordam chaqirdim	Вызвал(а) скорую	I called an ambulance
+Tibbiy aralashuvga oʻz ixtiyori bilan rozilik berish yoki uni rad etish.	Добровольно давать согласие на медицинское вмешательство или отказываться от него.	Freely consent to or refuse medical intervention.
+Tibbiy yordam olayotganda bemor quyidagi huquqlarga ega:	При получении медицинской помощи пациент имеет право:	When receiving medical care, a patient has the right to:
+Tibbiy yordam paytida sogʻligʻiga zarar yetkazilsa, zararning qonunda belgilangan tartibda qoplanishi.	На возмещение вреда, причинённого здоровью при оказании медицинской помощи, в порядке, установленном законом.	Compensation, as provided by law, for harm to health caused during medical care.
+Tibbiyot muassasalari	Медицинские учреждения	Healthcare facilities
+Tibbiyot va xizmat koʻrsatuvchi xodimlardan hurmat va xayrixohlik koʻrish.	На уважительное и доброжелательное отношение медицинского и обслуживающего персонала.	Respectful and kind treatment from medical and support staff.
+Til	Язык	Language
+Til modeli (ulangan boʻlsa) faqat erkin matnni tasniflaydi va darajani pasaytira olmaydi.	Языковая модель (если подключена) только классифицирует свободный текст и не может понизить уровень.	A language model (if connected) only classifies free text and cannot lower the level.
+Topilmadi	Не найдено	Not found
+Topilmadi — ShifoYoʻl	Не найдено — ShifoYoʻl	Not found — ShifoYoʻl
+Topish	Найти	Find
+Tugʻilgan sana	Дата рождения	Date of birth
+Tugʻilgan sana va jinsni kiriting — tavsiya aniqroq boʻladi	Укажите дату рождения и пол — рекомендация будет точнее	Add date of birth and sex for more accurate advice
+Tuman	Район	District
+Tuman statistikasi, signallar, murojaatlar	Статистика района, сигналы, обращения	District statistics, alerts, appeals
+Tumanlar	Районы	Districts
+Turmush oʻrtogʻim	Мой супруг(а)	My spouse
+Uyda nima qilish mumkin	Что можно сделать дома	What you can do at home
+Vaqtlar (vergul bilan)	Время (через запятую)	Times (comma-separated)
+Vaqti	Время	Time
+Vazifasi	Назначение	Purpose
+Viloyat	Область	Region
+Viloyat (Qoraqalpogʻistonda — Respublika vazirligi) sogʻliqni saqlash boshqarmasi.	Областное управление здравоохранения (в Каракалпакстане — министерство республики).	The regional health department (in Karakalpakstan — the Republic's ministry).
+Xalqaro standart	Международный стандарт	International standard
+Xalqaro tajriba	Международный опыт	International practice
+Xaritada qidirish	Искать на карте	Search on the map
+Xavfli belgilar	Опасные признаки	Danger signs
+Xavfli belgilar aniqlanmadi.	Опасных признаков не выявлено.	No danger signs found.
+Xavfli belgilar aniqlanmadi	Опасных признаков не выявлено	No danger signs found
+Xavfli savolga «Bilmayman» deb javob berilsa, natija kamida «bugun shifokorga».	Если на опасный вопрос ответить «Не знаю», результат будет не ниже «к врачу сегодня».	If a danger question is answered "Don't know", the result is at least "see a doctor today".
+Xavfsizlik	Безопасность	Safety
+Xizmat ishi, tavsiyadagi xato yoki tibbiy yordam sifati haqida shu yerda yozishingiz mumkin. Pilot davrida murojaatlar ShifoYoʻl jamoasi va hamkor poliklinika mas'ul xodimiga keladi.	Здесь можно написать о работе сервиса, ошибке в рекомендации или качестве медицинской помощи. В период пилота обращения получает команда ShifoYoʻl и ответственный сотрудник поликлиники-партнёра.	You can write here about the service, an error in the advice, or the quality of care. During the pilot, appeals go to the ShifoYoʻl team and the responsible staff member at the partner polyclinic.
+Xizmat nima qiladi	Что делает сервис	What the service does
+Xizmat sinov (MVP) bosqichida. Klinik mazmun shifokorlar tomonidan tasdiqlanmoqda.	Сервис на тестовом этапе (MVP). Клиническое содержание проходит утверждение у врачей.	The service is in a test (MVP) stage. Clinical content is being approved by doctors.
+Xulosa	Заключение	Summary
+Xulosa HL7 FHIR R5 formatida:	Заключение в формате HL7 FHIR R5:	Summary in HL7 FHIR R5:
+Xulosada nima bor	Что содержится в заключении	What the summary contains
+Xulosani qanday oʻqish, FHIR formati	Как читать заключение, формат FHIR	How to read the summary, FHIR format
+Xulosa nusxalandi	Заключение скопировано	Summary copied
+Nusxalandi	Скопировано	Copied
+Nusxa olib boʻlmadi	Не удалось скопировать	Could not copy
+Yangi	Новое	New
+— Yangi	— Новое	— New
+Yangi eslatma	Новое напоминание	New reminder
+Yangi murojaat	Новое обращение	New appeal
+Yangi parol	Новый пароль	New password
+Yangi tekshiruv	Новая проверка	New check
+Yaqin kunlarda oilaviy shifokorga	В ближайшие дни к семейному врачу	See your family doctor in the next few days
+Yaqin poliklinika va qabulxonalar	Ближайшие поликлиники и приёмные отделения	Nearby polyclinics and emergency departments
+Yaqin shifoxona	Ближайшая больница	Nearest facility
+Yondashuv Yevropaning milliy sogʻliq xizmatlari (Estoniya Sogʻliq sugʻurtasi jamgʻarmasi — Tervisekassa, Norvegiya — Helsenorge, Shvetsiya — 1177), Angliyaning NHS 111 online xizmati, Ada Health va Infermedica'ning 5 darajali triaj shkalasi tajribasiga asoslangan. Tekshiruv birinchi navbatda hayot uchun xavfli belgilarni soʻraydi, savollar eng xavflisidan boshlanadi.	Подход основан на опыте национальных служб здравоохранения Европы (Эстонская касса здоровья — Tervisekassa, Норвегия — Helsenorge, Швеция — 1177), английского NHS 111 online, Ada Health и 5-уровневой шкалы сортировки Infermedica. Сначала проверяются опасные для жизни признаки, вопросы начинаются с самых опасных.	The approach draws on European national health services (Estonian Health Insurance Fund — Tervisekassa, Norway — Helsenorge, Sweden — 1177), England's NHS 111 online, Ada Health and Infermedica's 5-level triage scale. Life-threatening signs are checked first and questions start with the most dangerous.
+Yopildi	Закрыто	Closed
+Yosh guruhlari	Возрастные группы	Age groups
+Yoshi	Возраст	Age
+Yosh koʻrsatilmagan	Возраст не указан	Age not given
+Yozganingizdan aniq alomat topilmadi. Tana xaritasidan yoki roʻyxatdan tanlang.	По вашему тексту симптом не определён. Выберите на карте тела или из списка.	No clear symptom was found in your text. Pick one on the body map or from the list.
+Yozganingizdan topildi	Найдено в вашем тексте	Found in your text
+Yoki roʻyxatdan tanlang	Или выберите из списка	Or choose from the list
+Yoʻl	Маршрут	Directions
+Yoʻllanma: alomatdan toʻgʻri yordamgacha	Направление: от симптома к нужной помощи	Referral: from symptom to the right care
+Yoʻnaltirish darajalari	Уровни направления	Care levels
+Yoʻnaltirish darajasi	Уровень направления	Care level
+Yoʻnaltirishni sunʼiy intellekt emas, shifokorlar tasdiqlaydigan qoidalar belgilaydi. Shubha boʻlsa, har doim shifokorga yuboradi.	Направление определяет не искусственный интеллект, а правила, утверждаемые врачами. В случае сомнения сервис всегда отправляет к врачу.	Care levels are set by doctor-approved rules, not by AI. When in doubt, it always sends you to a doctor.
+Yoʻq	Нет	No
+Yoʻq. Tekshiruvni darhol boshlashingiz mumkin. Roʻyxatdan oʻtsangiz, oila aʼzolari profillari, tarix va dori eslatmalari saqlanadi.	Нет. Проверку можно начать сразу. Если зарегистрируетесь, сохранятся профили семьи, история и напоминания о лекарствах.	No. You can start the check right away. If you register, family profiles, history and medicine reminders are saved.
+Yoʻq. U faqat qayerga va qanchalik tez borish kerakligini koʻrsatadi. Tashxisni shifokor qoʻyadi.	Нет. Он только показывает, куда и как срочно обращаться. Диагноз ставит врач.	No. It only shows where to go and how soon. A doctor makes the diagnosis.
+Yuborish	Отправить	Send
+Yuqori xavfli savolga «Bilmayman» — kamida «bugun shifokorga».	«Не знаю» на опасный вопрос — не ниже «к врачу сегодня».	"Don't know" on a high-risk question — at least "see a doctor today".
+alomatni tekshirish	проверка симптомов	symptom check
+belgisi bilan belgilangan maydonlar majburiy.	— поля, отмеченные этим знаком, обязательны.	marks required fields.
+bilan tanishdim: ShifoYoʻl tashxis qoʻymaydi va favqulodda holatda 103 ga qoʻngʻiroq qilish kerak.	прочитаны: ShifoYoʻl не ставит диагноз, а в экстренном случае нужно звонить 103.	read: ShifoYoʻl does not diagnose, and in an emergency you must call 103.
+Foydalanish shartlari	Условия использования	Terms of use
+bor,	есть,	present,
+formatida ham yuklab oladi:	: ресурсы	format:
+ga qoʻngʻiroq qiling.	.	.
+har kim sogʻligʻini saqlash va malakali tibbiy xizmatdan foydalanish huquqiga ega	каждый имеет право на охрану здоровья и квалифицированную медицинскую помощь	everyone has the right to health and qualified medical care
+kabinetingizda	в кабинете	in your account
+koʻrasiz.	.	.
+maxfiylik siyosati	политика конфиденциальности	privacy policy
+maxfiylik siyosatiga	политике конфиденциальности	privacy policy
+murojaat shakli	форму обращения	appeal form
+murojaat yuboring	отправьте обращение	send an appeal
+muvofiq qayta ishlanishiga roziman.	.	.
+muvofiq shifrlangan holda saqlanishiga roziman.	.	.
+nomaʼlum.	неизвестно.	unknown.
+oldingi qadam	предыдущий шаг	the step before
+orqali «Taklif» turida yozing.	напишите с типом «Предложение».	with the type "Suggestion".
+profilingizni toʻldiring	заполните профиль	complete your profile
+profilni toʻldiring	заполните профиль	complete the profile
+resurslari. Bu Raqamli sogʻliqni saqlash platformasi bilan bir xil standart.	. Это тот же стандарт, что и у Платформы цифрового здравоохранения.	resources. The same standard as the Digital Health Platform.
+shifrlangan holda	в зашифрованном виде	stored encrypted
+tekshiruvdan oʻting	пройдите проверку	take the check
+va	и	and
+yoki telefon raqami bilan	или по номеру телефона	or with a phone number
+yoʻq,	нет,	absent,
+yuboring.	.	.
+yuqoridagi davlat kanallaridan foydalaning.	используйте указанные выше государственные каналы.	use the government channels above.
+«Fuqarolar sogʻligʻini saqlash toʻgʻrisida»gi Qonun, 265-I (lex.uz)	Закон «Об охране здоровья граждан», № 265-I (lex.uz)	Law "On Protection of Citizens' Health", No. 265-I (lex.uz)
+«Shaxsga doir maʼlumotlar toʻgʻrisida»gi Qonun (OʻRQ-547) asosida siz: maʼlumotlaringizni yuklab olishingiz (JSON va HL7 FHIR), tuzatishingiz, statistikaga rozilikni qaytarib olishingiz va hisobingizni butunlay oʻchirishingiz mumkin. Bularning barchasi «Kabinet → Sozlamalar» boʻlimida.	На основании Закона «О персональных данных» (ЗРУ-547) вы можете скачать свои данные (JSON и HL7 FHIR), исправить их, отозвать согласие на статистику и полностью удалить учётную запись. Всё это — в разделе «Кабинет → Настройки».	Under the Law on Personal Data (ZRU-547) you can download your data (JSON and HL7 FHIR), correct it, withdraw consent to statistics and delete your account completely. All of this is in "Account → Settings".
+«Tavsiyada xato» turidagi murojaat	обращение с типом «Ошибка в рекомендации»	an appeal of the type "Error in the advice"
+— shikoyat yozishni kutmang, darhol	— не тратьте время на жалобу, сразу звоните	— don't wait to write a complaint, call
+Hayot xavf ostida boʻlsa, kutmang	Если жизнь в опасности — не ждите	If a life is in danger, don't wait
+‹ Orqaga	‹ Назад	‹ Back
+← Bosh sahifa	← На главную	← Home
+← Kirish sahifasiga qaytish	← Вернуться ко входу	← Back to sign in
+← Orqaga	← Назад	← Back
+← Tekshiruvlar	← Проверки	← Checks
+Kirish va roʻyxatdan oʻtish	Вход и регистрация	Sign in and register
+Davom etish uchun ikkita majburiy rozilikni belgilang	Чтобы продолжить, отметьте оба обязательных согласия	Tick both required consents to continue
+Ikkala majburiy rozilikni belgilang	Отметьте оба обязательных согласия	Tick both required consents
+Ikkala majburiy rozilikni belgilang.	Отметьте оба обязательных согласия.	Tick both required consents.
+Davom etish uchun rozilik bering	Дайте согласие, чтобы продолжить	Give consent to continue
+OneID orqali kirdingiz. Xizmatdan foydalanishdan oldin shartlar bilan tanishing.	Вы вошли через OneID. Перед использованием сервиса ознакомьтесь с условиями.	You signed in with OneID. Please review the terms before using the service.
+Rahmat, javobingiz saqlandi	Спасибо, ваш ответ сохранён	Thanks, your answer was saved
+Ahvol yomonlashgan boʻlsa, qayta tekshiruvdan oʻting yoki 103 ga qoʻngʻiroq qiling	Если стало хуже, пройдите проверку заново или звоните 103	If you got worse, take the check again or call 103
+Bu tekshiruvni oʻchirasizmi?	Удалить эту проверку?	Delete this check?
+Bu amalni qaytarib boʻlmaydi.	Это действие нельзя отменить.	This cannot be undone.
+Ha, oʻchirish	Да, удалить	Yes, delete
+Profil va uning tarixini oʻchirasizmi?	Удалить профиль и его историю?	Delete the profile and its history?
+Eslatmani oʻchirasizmi?	Удалить напоминание?	Delete this reminder?
+Eslatma qoʻshildi	Напоминание добавлено	Reminder added
+Parol yangilandi	Пароль обновлён	Password updated
+Boshqa qurilmalardan chiqildi	Выполнен выход на других устройствах	Signed out on other devices
+Boshqa qurilmalardan chiqish	Выйти на других устройствах	Sign out on other devices
+Hisob oʻchirildi	Учётная запись удалена	Account deleted
+Tasdiqlash uchun OCHIRISH deb yozing	Для подтверждения напишите OCHIRISH	Type OCHIRISH to confirm
+Rol oʻzgartirildi	Роль изменена	Role changed
+Joylashuvni aniqlab boʻlmaydi	Не удаётся определить местоположение	Cannot determine your location
+Joylashuvga ruxsat berilmadi	Доступ к местоположению не разрешён	Location permission was denied
+Ovozni tanib boʻlmadi. Matn bilan yozing	Не удалось распознать голос. Напишите текстом	Voice not recognised. Please type instead
+Mikrofon bu yerda ishlamaydi	Микрофон здесь не работает	The microphone doesn't work here
+Murojaat turini tanlang	Выберите тип обращения	Choose the type of appeal
+Shaxsiy maʼlumotlarni qayta ishlashga rozilik bering	Дайте согласие на обработку персональных данных	Give consent to process personal data
+Server bilan aloqa yoʻq. Internetni tekshiring	Нет связи с сервером. Проверьте интернет	No connection to the server. Check your internet
+Xatolik yuz berdi	Произошла ошибка	Something went wrong
+Yuklanmoqda…	Загрузка…	Loading…
+Xatolik	Ошибка	Error
+Kirish kaliti notoʻgʻri.	Неверный ключ доступа.	Wrong access key.
+OneID orqali kirish hozircha sozlanmagan.	Вход через OneID пока не настроен.	OneID sign-in is not configured yet.
+OneID orqali kirishda xatolik. Qayta urinib koʻring.	Ошибка входа через OneID. Попробуйте ещё раз.	OneID sign-in failed. Please try again.
+Signal:	Сигнал:	Alert:
+Tuman SES va poliklinika bilan bogʻlaning.	Свяжитесь с районной СЭС и поликлиникой.	Contact the district sanitary-epidemiological service and polyclinic.
+Ahvol qanday?	Как самочувствие?	How are they now?
+Tavsiya:	Рекомендация:	Advice:
+Yaxshilandi	Улучшилось	Improved
+Shifokorga bordi	Был(а) у врача	Saw a doctor
+Tez yordam chaqirdi	Вызвал(а) скорую	Called an ambulance
+Yomonlashdi	Ухудшилось	Got worse
+Hech qayerga bormadi	Никуда не обращался	Did not seek care
+Kabinet orqali	Через кабинет	Via account
+1–2 soat	1–2 часа	1–2 hours
+Bugun	Сегодня	Today
+1–3 kun	1–3 дня	1–3 days
+Uyda	Дома	Home
+har kuni	ежедневно	daily
+Har kuni	Ежедневно	Daily
+ayol	женщина	female
+erkak	мужчина	male
+Tasdiqlangan	подтверждён	verified
+OneID orqali	через OneID	via OneID
+OneID orqali tasdiqlangan hisob.	Учётная запись подтверждена через OneID.	Account verified with OneID.
+Nomaʼlum qurilma	Неизвестное устройство	Unknown device
+shu qurilma	это устройство	this device
+Berilgan	Дано	Given
+Berilmagan	Не дано	Not given
+Ochiq	Открыт	Open
+Umumiy maʼlumot	Общие сведения	Overview
+# --- yangi shablon (GOV.UK/NHS)
+(ixtiyoriy)	(необязательно)	(optional)
+103 ga qoʻngʻiroq qiling	позвоните 103	call 103
+Alomatlar A–Z	Симптомы от А до Я	Symptoms A to Z
+Bir necha savolga javob bering. ShifoYoʻl sizga yoki oila aʼzongizga qaysi yordam kerakligini aytadi: uyda parvarish, oilaviy shifokor, shoshilinch qabulxona yoki 103.	Ответьте на несколько вопросов. ShifoYoʻl подскажет, какая помощь нужна вам или члену семьи: уход дома, семейный врач, приёмное отделение или 103.	Answer a few questions. ShifoYoʻl tells you what help you or a family member needs: home care, a family doctor, an emergency department or 103.
+Bir nechtasini tanlash mumkin. Boʻlmasa, oʻtkazib yuboring.	Можно выбрать несколько. Если нет — пропустите.	You can choose more than one. If none, skip this.
+Bittasi boʻlsa ham bosing — boshqa savol bermaymiz, darhol yordam yoʻlini koʻrsatamiz.	Нажмите, даже если есть только один, — больше вопросов не будет, сразу покажем, куда обращаться.	Select one even if only one applies — we will not ask more questions and will show you where to get help at once.
+Bola va keksa ota-onangiz uchun	Для ребёнка и пожилых родителей	For your child or elderly parents
+Bosh sahifaga qaytish	Вернуться на главную	Go to the home page
+Boshqa xizmatlar	Другие услуги	Other services
+Bu xizmatdan foydalaning, agar:	Воспользуйтесь сервисом, если:	Use this service if:
+Bu yangi xizmat. Fikringiz uni yaxshilashga yordam beradi:	Это новый сервис. Ваш отзыв поможет его улучшить:	This is a new service. Your feedback will help us improve it:
+DMED'dan farqi nima?	Чем отличается от DMED?	How is it different from DMED?
+DMED — qabulga yozilish, elektron karta va retseptlar tizimi. ShifoYoʻl undan oldingi qadam: qaysi shifokorga va qanchalik tez borishni aniqlaydi, natijada DMED havolasini beradi.	DMED — система записи на приём, электронной карты и рецептов. ShifoYoʻl — предыдущий шаг: определяет, к какому врачу и как срочно идти, и даёт ссылку на DMED в результате.	DMED is the system for appointments, electronic records and prescriptions. ShifoYoʻl is the step before: it works out which doctor to see and how soon, and links to DMED in the result.
+Favqulodda holat:	Экстренно:	Emergency:
+Hozir quyidagilardan biri bormi?	Есть ли сейчас что-то из этого?	Is any of these happening now?
+Javoblaringizga qarab beshta darajadan biri chiqadi:	По вашим ответам вы получите один из пяти уровней:	Based on your answers you will get one of five levels:
+Javobni tanlang	Выберите ответ	Select an answer
+Kuchli	Высокий	High
+Oddiy	Обычный	Normal
+Manzilni yozgan boʻlsangiz, toʻgʻriligini tekshiring.	Если вы ввели адрес вручную, проверьте его.	If you typed the address, check it is correct.
+Mundarija	Содержание	Contents
+Mutaxassislar uchun	Специалистам	For professionals
+Nafas qiyin boʻlsa, koʻkrakda kuchli ogʻriq, hushdan ketish, yuz qiyshayishi yoki toʻxtamaydigan qon ketish boʻlsa — hozir	При затруднённом дыхании, сильной боли в груди, потере сознания, перекосе лица или кровотечении, которое не останавливается, —	If there is difficulty breathing, severe chest pain, fainting, a drooping face or bleeding that will not stop —
+Natija qanday boʻladi	Каким будет результат	What the result looks like
+Oila aʼzolari profillari	Профили членов семьи	Family profiles
+Oilaviy poliklinika va qabulxonalar	Семейные поликлиники и приёмные отделения	Family polyclinics and emergency departments
+Orqaga	Назад	Back
+Oʻz soʻzingiz bilan yozing. Masalan: kechadan beri boshim ogʻriyapti, isitmam 38	Опишите своими словами. Например: со вчерашнего дня болит голова, температура 38	Describe it in your own words. For example: headache since yesterday, temperature 38
+Qayerga va qanchalik tez borish kerakligini bilib oling	Узнайте, куда и как срочно обращаться	Find out where to go and how soon
+Qayerga va qanchalik tez borish kerak	Куда и как срочно обращаться	Where to go and how soon
+ShifoYoʻl tashxis qoʻymaydi va shifokor oʻrnini bosmaydi. Hayot xavf ostida boʻlsa —	ShifoYoʻl не ставит диагноз и не заменяет врача. Если жизнь в опасности —	ShifoYoʻl does not diagnose or replace a doctor. If a life is in danger —
+Shifokor buyurgan dorilar uchun	Для лекарств, назначенных врачом	For medicines your doctor prescribed
+Shikoyat, taklif yoki savol yuborish	Отправить жалобу, предложение или вопрос	Send a complaint, suggestion or question
+Sinov	Бета	Beta
+Tekshiruv 1–2 daqiqa oladi. Roʻyxatdan oʻtish shart emas.	Проверка занимает 1–2 минуты. Регистрация не нужна.	The check takes 1–2 minutes. You do not need to register.
+Tez yordam — 103	Скорая помощь — 103	Ambulance — 103
+Vazirlik ishonch telefoni — 1003	Телефон доверия министерства — 1003	Ministry hotline — 1003
+Xatolik bor	Есть ошибка	There is a problem
+Xizmat tashxis qoʻymaydi va dori tavsiya qilmaydi. Savollar shifokorlar tasdiqlaydigan qoidalar asosida tuzilgan. Shubha boʻlsa, har doim shifokorga yuboradi.	Сервис не ставит диагноз и не рекомендует лекарства. Вопросы составлены по правилам, утверждаемым врачами. В случае сомнения всегда направляет к врачу.	The service does not diagnose or recommend medicines. Questions follow rules approved by doctors. When in doubt, it always sends you to a doctor.
+Xizmatlar	Услуги	Services
+Yaqin shifoxonalar	Ближайшие больницы	Nearby facilities
+Yordam	Помощь	Help
+oʻzingizni yoki yaqiningizni nima bezovta qilayotganini bilmasangiz;	вы не знаете, что беспокоит вас или близкого человека;	you are not sure what is wrong with you or someone close to you
+qaysi shifokorga borishni bilmasangiz;	вы не знаете, к какому врачу идти;	you do not know which doctor to see
+kutish mumkinmi yoki hozir yordam kerakmi — ishonchingiz komil boʻlmasa.	вы не уверены, можно ли подождать или помощь нужна сейчас.	you are not sure whether you can wait or need help now
+taklif yuboring	отправьте предложение	send a suggestion
+yoki	или	or

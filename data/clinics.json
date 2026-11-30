@@ -1,0 +1,11 @@
+{
+  "sample": true,
+  "note": "NAMUNA maʼlumot. Pilotdan oldin tuman sogʻliqni saqlash boʻlimidan olingan haqiqiy manzil, telefon va ish vaqtlari bilan almashtiring.",
+  "items": [
+    { "id": "c1", "name": "1-son oilaviy poliklinika (namuna)", "type": "Oilaviy poliklinika", "addr": "Qarshi shahri, markaziy qism", "hours": "Du–Sha, 8:00–18:00", "lat": 38.8606, "lng": 65.7891 },
+    { "id": "c2", "name": "2-son oilaviy poliklinika (namuna)", "type": "Oilaviy poliklinika", "addr": "Qarshi shahri, shimoliy qism", "hours": "Du–Sha, 8:00–18:00", "lat": 38.8790, "lng": 65.7960 },
+    { "id": "c3", "name": "Viloyat koʻp tarmoqli tibbiyot markazi, qabulxona (namuna)", "type": "Shoshilinch qabulxona", "addr": "Qarshi shahri", "hours": "Har kuni, 24 soat", "lat": 38.8520, "lng": 65.8020 },
+    { "id": "c4", "name": "Qishloq oilaviy poliklinikasi (namuna)", "type": "Oilaviy poliklinika", "addr": "Qarshi tumani, mahalla markazi", "hours": "Du–Ju, 8:00–17:00", "lat": 38.9100, "lng": 65.7300 },
+    { "id": "c5", "name": "Tuman tibbiyot birlashmasi, qabulxona (namuna)", "type": "Shoshilinch qabulxona", "addr": "Qarshi tumani markazi", "hours": "Har kuni, 24 soat", "lat": 38.9300, "lng": 65.7000 }
+  ]
+}

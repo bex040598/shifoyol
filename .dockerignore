@@ -1,0 +1,4 @@
+node_modules
+var
+dist
+tests/e2e/shots

@@ -1,0 +1,384 @@
+# oʻzbekcha	русский	English
+# --- belgilar va texnik nomlar
+A	A	A
+A+	A+	A+
+A++	A++	A++
+API	API	API
+DMED	DMED	DMED
+DMED, my.gov.uz	DMED, my.gov.uz	DMED, my.gov.uz
+Email	Эл. почта	Email
+FHIR (JSON)	FHIR (JSON)	FHIR (JSON)
+HL7 FHIR R5	HL7 FHIR R5	HL7 FHIR R5
+ID	ID	ID
+OneID	OneID	OneID
+OneID (id.egov.uz)	OneID (id.egov.uz)	OneID (id.egov.uz)
+Patient	Patient	Patient
+QuestionnaireResponse	QuestionnaireResponse	QuestionnaireResponse
+RiskAssessment	RiskAssessment	RiskAssessment
+ShifoYoʻl	ShifoYoʻl	ShifoYoʻl
+client_id	client_id	client_id
+client_secret	client_secret	client_secret
+gov.uz/ssv	gov.uz/ssv	gov.uz/ssv
+grant_type=one_access_token_identify	grant_type=one_access_token_identify	grant_type=one_access_token_identify
+grant_type=one_authorization_code	grant_type=one_authorization_code	grant_type=one_authorization_code
+response_type=one_code	response_type=one_code	response_type=one_code
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
+# --- yosh guruhlari
+1 yoshgacha	До 1 года	Under 1 year
+1–4 yosh	1–4 года	1–4 years
+5–15 yosh	5–15 лет	5–15 years
+16–64 yosh	16–64 года	16–64 years
+65 va undan katta	65 и старше	65 and over
+# --- surunkali
+Astma yoki surunkali oʻpka kasalligi	Астма или хроническое заболевание лёгких	Asthma or chronic lung disease
+Buyrak kasalligi	Болезнь почек	Kidney disease
+Immuniteti pasaygan (kimyoterapiya, gormon dorilar)	Сниженный иммунитет (химиотерапия, гормональные препараты)	Weakened immunity (chemotherapy, steroid medicines)
+Qandli diabet	Сахарный диабет	Diabetes
+Yuqori qon bosimi	Повышенное давление	High blood pressure
+Yurak kasalligi	Болезнь сердца	Heart disease
+# --- darajalar
+Darhol	Немедленно	Immediately
+1–2 soat ichida	В течение 1–2 часов	Within 1–2 hours
+24 soat ichida	В течение 24 часов	Within 24 hours
+1–3 kun ichida	В течение 1–3 дней	Within 1–3 days
+Kuzatib boring	Наблюдайте	Keep watching
+Hozir 103 ga qoʻngʻiroq qiling	Звоните 103 сейчас	Call 103 now
+hozir 103 ga qoʻngʻiroq qiling	звоните 103 сейчас	call 103 now
+1–2 soat ichida shoshilinch yordam oling	Получите срочную помощь в течение 1–2 часов	Get urgent care within 1–2 hours
+1–2 soat ichida shoshilinch yordam oling	Получите срочную помощь в течение 1–2 часов	Get urgent care within 1–2 hours
+Bugun shifokorga murojaat qiling	Обратитесь к врачу сегодня	See a doctor today
+bugun shifokorga murojaat qiling	обратитесь к врачу сегодня	see a doctor today
+Navbatdagi qabulga yoziling	Запишитесь на плановый приём	Book a routine appointment
+navbatdagi qabulga yoziling	запишитесь на плановый приём	book a routine appointment
+Uyda parvarish yetarli boʻlishi mumkin	Может быть достаточно ухода дома	Home care may be enough
+uyda parvarish yetarli boʻlishi mumkin	может быть достаточно ухода дома	home care may be enough
+Tez tibbiy yordam (103)	Скорая медицинская помощь (103)	Ambulance (103)
+Tuman tibbiyot birlashmasi qabulxonasi (shoshilinch boʻlim)	Приёмное отделение районного медобъединения (неотложное)	District medical association emergency department
+Oilaviy poliklinika yoki tuman qabulxonasi	Семейная поликлиника или районное приёмное отделение	Family polyclinic or district emergency department
+Oilaviy shifokor	Семейный врач	Family doctor
+Uyda	Дома	Home
+Bu belgilar hayot uchun xavfli holatga oʻxshaydi. Kutmang va oʻzingiz mashina haydab bormang.	Эти признаки похожи на опасное для жизни состояние. Не ждите и не садитесь сами за руль.	These signs look like a life-threatening condition. Don't wait, and don't drive yourself.
+103 raqamiga qoʻngʻiroq qiling va manzilni aniq ayting.	Позвоните 103 и чётко назовите адрес.	Call 103 and give the exact address.
+Bemorni yolgʻiz qoldirmang, eshikni ochib qoʻying.	Не оставляйте пациента одного, откройте дверь.	Don't leave the patient alone; unlock the door.
+Bemor ichayotgan dorilarni tayyorlab qoʻying.	Подготовьте лекарства, которые принимает пациент.	Have the patient's medicines ready.
+Holat shoshilinch koʻrikni talab qiladi, lekin hozircha 103 shart emas. Yetib borish imkoni boʻlmasa, 103 ga qoʻngʻiroq qiling.	Состояние требует срочного осмотра, но звонить 103 пока не обязательно. Если добраться невозможно, звоните 103.	This needs an urgent examination, but 103 is not required yet. If you cannot get there, call 103.
+Yaqin kishi bilan qabulxonaga boring.	Поезжайте в приёмное отделение с близким человеком.	Go to the emergency department with someone close to you.
+Pasport va ichayotgan dorilaringizni oling.	Возьмите паспорт и лекарства, которые принимаете.	Take your passport and the medicines you take.
+Yoʻlda ahvol yomonlashsa, 103 ga qoʻngʻiroq qiling.	Если по дороге станет хуже, звоните 103.	If you get worse on the way, call 103.
+Shifokor bugun yoki eng kechi ertaga koʻrishi kerak.	Врач должен осмотреть сегодня или самое позднее завтра.	A doctor should see you today or tomorrow at the latest.
+Oilaviy poliklinikaga qoʻngʻiroq qilib, bugungi qabulga yoziling.	Позвоните в семейную поликлинику и запишитесь на сегодня.	Call your family polyclinic and book an appointment for today.
+Alomat qachon boshlanganini va harorat, bosim raqamlarini yozib boring.	Записывайте, когда начался симптом, а также температуру и давление.	Note when the symptom started and your temperature and blood pressure readings.
+Holat shoshilinch emas, lekin shifokor koʻrigi kerak.	Состояние не срочное, но нужен осмотр врача.	Not urgent, but a doctor should examine you.
+Oilaviy shifokoringizga yaqin kunlar uchun yoziling.	Запишитесь к семейному врачу на ближайшие дни.	Book your family doctor for the next few days.
+Alomatlar kundaligini yuriting: qachon, qancha davom etdi, nima yengillatdi.	Ведите дневник симптомов: когда, сколько длилось, что облегчило.	Keep a symptom diary: when, how long, what helped.
+Odatda bunday alomatlar bir necha kunda oʻtib ketadi. Quyidagi belgilardan biri paydo boʻlsa, qayta tekshiring.	Обычно такие симптомы проходят за несколько дней. Если появится любой из признаков ниже, проверьте снова.	Symptoms like these usually pass in a few days. If any of the signs below appear, check again.
+# --- xavfli belgilar (EMERGENCY)
+Nafas olmayapti yoki juda qiyin nafas olyapti	Не дышит или дышит с большим трудом	Not breathing or struggling to breathe
+Kuchli, ezuvchi koʻkrak ogʻrigʻi	Сильная давящая боль в груди	Severe crushing chest pain
+Yuz qiyshaydi, gap buzildi yoki qoʻl-oyoq bir tomonda kuchsizlandi	Перекосилось лицо, нарушилась речь или ослабли рука и нога с одной стороны	Face drooping, slurred speech or weakness on one side
+Hushdan ketdi yoki uygʻotib boʻlmayapti	Потерял сознание или не удаётся разбудить	Unconscious or cannot be woken
+Bosib turganda ham toʻxtamaydigan kuchli qon ketishi	Сильное кровотечение, которое не останавливается при прижатии	Heavy bleeding that doesn't stop with pressure
+Talvasa (tutqanoq) boʻldi	Были судороги (припадок)	Had a seizure (fit)
+Lab, til yoki yuz shishib, nafas olish qiyinlashdimi?	Опухли губы, язык или лицо, и стало трудно дышать?	Are the lips, tongue or face swollen, making it hard to breathe?
+Yuz, lab yoki til shishib, nafas qisyapti	Опухли лицо, губы или язык, не хватает воздуха	Swollen face, lips or tongue with breathlessness
+Tugʻruq boshlandi: qogʻonoq suvi ketdi, toʻlgʻoq tez-tez, chaqaloq tugʻilmoqda	Начались роды: отошли воды, частые схватки, ребёнок рождается	Labour has started: waters broke, frequent contractions, the baby is coming
+Toʻsatdan hushi chalkashdi: ismini yoki yoshini ayta olmayapti	Внезапная спутанность сознания: не может назвать своё имя или возраст	Sudden confusion: cannot say their name or age
+Avtohalokat, balanddan yiqilish yoki boshqa ogʻir jarohat	ДТП, падение с высоты или другая тяжёлая травма	Road accident, fall from height or other serious injury
+Oʻziga yoki boshqalarga zarar yetkazish xavfi bor	Есть риск причинить вред себе или другим	Risk of harming themselves or others
+Avval 11 ta hayot uchun xavfli belgi soʻraladi; bittasi boʻlsa — 103.	Сначала спрашиваются 11 опасных для жизни признаков; если есть хотя бы один — 103.	First 11 life-threatening signs are asked; if any is present — 103.
+# --- shikoyatlar
+Bel ogʻrigʻi	Боль в пояснице	Back pain
+Bosh aylanishi, qon bosimi, hushdan ketish	Головокружение, давление, обморок	Dizziness, blood pressure, fainting
+Bosh ogʻrigʻi	Головная боль	Headache
+Homiladorlik paytida bezovtalik	Беспокойство во время беременности	A concern during pregnancy
+Ich ketishi, qayt qilish	Диарея, рвота	Diarrhoea, vomiting
+Isitma	Температура	Fever
+Jarohat, kuyish, hayvon tishlashi	Травма, ожог, укус животного	Injury, burn, animal bite
+Koʻkrak ogʻrigʻi	Боль в груди	Chest pain
+Nafas qisishi	Одышка	Shortness of breath
+Qorin ogʻrigʻi	Боль в животе	Abdominal pain
+Siyganda ogʻriq yoki achishish	Боль или жжение при мочеиспускании	Pain or burning when urinating
+Tomoq ogʻrigʻi	Боль в горле	Sore throat
+Toshma, qichishish, allergiya	Сыпь, зуд, аллергия	Rash, itching, allergy
+Yoʻtal, shamollash	Кашель, простуда	Cough, cold
+# --- mutaxassislar
+Oilaviy shifokor (bolalarda pediatr)	Семейный врач (у детей — педиатр)	Family doctor (paediatrician for children)
+Oilaviy shifokor, kerak boʻlsa LOR	Семейный врач, при необходимости ЛОР	Family doctor, an ENT if needed
+Oilaviy shifokor, kerak boʻlsa dermatolog yoki allergolog	Семейный врач, при необходимости дерматолог или аллерголог	Family doctor, a dermatologist or allergist if needed
+Oilaviy shifokor, kerak boʻlsa infeksionist	Семейный врач, при необходимости инфекционист	Family doctor, an infectious disease specialist if needed
+Oilaviy shifokor, kerak boʻlsa jarroh	Семейный врач, при необходимости хирург	Family doctor, a surgeon if needed
+Oilaviy shifokor, kerak boʻlsa kardiolog yoki nevrolog	Семейный врач, при необходимости кардиолог или невролог	Family doctor, a cardiologist or neurologist if needed
+Oilaviy shifokor, kerak boʻlsa nevrolog	Семейный врач, при необходимости невролог	Family doctor, a neurologist if needed
+Oilaviy shifokor, kerak boʻlsa nevrolog yoki travmatolog	Семейный врач, при необходимости невролог или травматолог	Family doctor, a neurologist or trauma specialist if needed
+Oilaviy shifokor, kerak boʻlsa pulmonolog yoki ftiziatr	Семейный врач, при необходимости пульмонолог или фтизиатр	Family doctor, a lung or TB specialist if needed
+Oilaviy shifokor, kerak boʻlsa urolog yoki ginekolog	Семейный врач, при необходимости уролог или гинеколог	Family doctor, a urologist or gynaecologist if needed
+Oilaviy shifokor, keyin kardiolog	Семейный врач, затем кардиолог	Family doctor, then a cardiologist
+Oilaviy shifokor, keyin pulmonolog	Семейный врач, затем пульмонолог	Family doctor, then a lung specialist
+Travmatolog yoki jarroh	Травматолог или хирург	Trauma specialist or surgeon
+Homiladorlikni kuzatayotgan akusher-ginekolog	Акушер-гинеколог, ведущий беременность	The obstetrician-gynaecologist following the pregnancy
+# --- savollar
+Astma yoki surunkali oʻpka kasalligi bor va odatiy ingalyator yordam bermayaptimi?	Есть астма или хроническое заболевание лёгких, и обычный ингалятор не помогает?	Do you have asthma or chronic lung disease and your usual inhaler isn't helping?
+Atrof aylanib, qusish bilan birga yura olmayapsizmi?	Всё вокруг кружится, есть рвота и вы не можете идти?	Is the room spinning, with vomiting, so you can't walk?
+Axlatda ozroq qon yoki shilliq bormi?	Есть немного крови или слизи в стуле?	Is there a little blood or mucus in the stool?
+Balgʻamda qon izlari bormi?	Есть прожилки крови в мокроте?	Are there streaks of blood in the phlegm?
+Belning bir tomonida kuchli ogʻriq, isitma va titroq bormi?	Есть сильная боль с одной стороны поясницы, температура и озноб?	Is there severe pain on one side of the lower back with fever and chills?
+Bola suyuqlik ichmayapti, 12 soatdan beri siymayapti yoki juda sustmi?	Ребёнок не пьёт, не мочится 12 часов или очень вялый?	Is the child not drinking, not passing urine for 12 hours, or very floppy?
+Bola suyuqlikni ham qusib tashlayaptimi va juda sustmi?	Ребёнка рвёт даже жидкостью и он очень вялый?	Is the child vomiting even fluids and very floppy?
+Bolaning harakati odatdagidan kamaydi yoki sezilmayaptimi (24 haftadan keyin)?	Шевеления ребёнка стали реже обычного или не ощущаются (после 24 недель)?	Is the baby moving less than usual or not at all (after 24 weeks)?
+Bosh ogʻrigʻi haftada bir necha marta takrorlanyaptimi?	Головная боль повторяется несколько раз в неделю?	Does the headache come back several times a week?
+Boshga zarba tushgandan keyin boshlandimi?	Началось после удара по голове?	Did it start after a blow to the head?
+Boshga zarbadan keyin hushdan ketdi, talvasa boʻldi yoki qayta-qayta qusyaptimi?	После удара по голове была потеря сознания, судороги или повторная рвота?	After a head injury, was there loss of consciousness, a seizure or repeated vomiting?
+Bosib turganda ham qon ketishi toʻxtamayaptimi?	Кровотечение не останавливается даже при прижатии?	Does the bleeding continue even with pressure?
+Bu hayotingizdagi eng kuchli, bir necha soniyada boshlangan ogʻriqmi?	Это самая сильная боль в вашей жизни, начавшаяся за несколько секунд?	Is this the worst pain of your life, starting within seconds?
+Chaqaloq 3 oylikdan kichik va harorat 38 °C yoki undan yuqorimi?	Ребёнку меньше 3 месяцев и температура 38 °C или выше?	Is the baby under 3 months old with a temperature of 38 °C or higher?
+Ensa qotib qoldimi yoki yorugʻlikdan bezovta boʻlyaptimi?	Затылок одеревенел или беспокоит свет?	Is the neck stiff, or does light hurt?
+Gapirishga ham nafas yetmayaptimi (jumlani oxirigacha ayta olmaysizmi)?	Не хватает воздуха даже для речи (не можете договорить фразу)?	Are you too breathless to speak (can't finish a sentence)?
+Harorat 38.5 °C dan yuqori va bodomsimon bezlarda oq-yiringli qoplama bormi?	Температура выше 38,5 °C и на миндалинах белый гнойный налёт?	Is the temperature above 38.5 °C with white pus on the tonsils?
+Harorat 39 °C yoki undan yuqorimi?	Температура 39 °C или выше?	Is the temperature 39 °C or higher?
+Homiladorlik ehtimoli bor va qorinning pastida kuchli ogʻriq yoki qon ketish bormi?	Возможна беременность и есть сильная боль внизу живота или кровотечение?	Could you be pregnant, with severe lower abdominal pain or bleeding?
+Homiladormisiz?	Вы беременны?	Are you pregnant?
+Hush chalkashyaptimi yoki bemorni uygʻotish qiyinmi?	Спутанность сознания или пациента трудно разбудить?	Is there confusion, or is the patient hard to wake?
+Hush chalkashyaptimi, uygʻotish qiyinmi yoki talvasa boʻldimi?	Спутанность сознания, трудно разбудить или были судороги?	Is there confusion, difficulty waking, or a seizure?
+Hushdan ketdi va hali toʻliq oʻziga kelmadimi?	Потерял сознание и ещё не пришёл в себя полностью?	Did they faint and still not fully come round?
+Ich ketishi 3 kundan, qayt qilish 1 kundan beri toʻxtamayaptimi?	Диарея не проходит больше 3 дней, рвота — больше суток?	Has diarrhoea lasted over 3 days or vomiting over 1 day?
+Isitma 3 kundan beri bormi yoki nafas olganda koʻkrak sanchiyaptimi?	Температура держится 3 дня или колет в груди при вдохе?	Has the fever lasted 3 days, or is there a stabbing chest pain when breathing?
+Isitma 3 kundan beri tushmayaptimi?	Температура не снижается уже 3 дня?	Has the fever not come down for 3 days?
+Isitma bilan birga ensa qotib qoldimi yoki yorugʻlikka qaray olmaysizmi?	Вместе с температурой одеревенел затылок или не можете смотреть на свет?	With the fever, is the neck stiff or can't you look at light?
+Isitma bilan birgami yoki sababsiz ozib ketish bormi?	Вместе с температурой или есть беспричинная потеря веса?	Is it with fever, or is there unexplained weight loss?
+Isitma bilan birgami?	Вместе с температурой?	Is there a fever as well?
+Isitma va balgʻamli yoʻtal bilan birgami?	Вместе с температурой и кашлем с мокротой?	Is it with fever and a productive cough?
+Isitma va yoʻtal bilan birga, nafas olganda sanchiyaptimi?	С температурой и кашлем, колет при вдохе?	With fever and cough, does it stab when you breathe?
+It, mushuk yoki boshqa hayvon tishladimi yoki tirnadimi?	Укусила или поцарапала собака, кошка или другое животное?	Were you bitten or scratched by a dog, cat or other animal?
+Koʻkrak ogʻrigʻi yoki juda tez, notekis yurak urishi bilan birgami?	Вместе с болью в груди или очень частым, неровным сердцебиением?	Is it with chest pain or a very fast, irregular heartbeat?
+Koʻp miqdorda (bir qoshiqdan koʻp) qon tupuryapsizmi?	Откашливаете много крови (больше ложки)?	Are you coughing up a lot of blood (more than a spoonful)?
+Koʻrish toʻsatdan buzildimi yoki bir koʻz qattiq ogʻriyaptimi?	Внезапно ухудшилось зрение или сильно болит один глаз?	Has your vision suddenly changed, or is one eye very painful?
+Kuchli bosh ogʻrigʻi bilan birga koʻz oldi qorongʻilashdimi yoki yuz-qoʻl shishdimi?	Вместе с сильной головной болью потемнело в глазах или отекли лицо и руки?	With a severe headache, has your vision darkened or your face and hands swollen?
+Kuchli bosh ogʻrigʻi, koʻz oldi qorongʻilashishi yoki yuz-qoʻl toʻsatdan shishdimi?	Сильная головная боль, потемнение в глазах или внезапный отёк лица и рук?	Severe headache, darkened vision or sudden swelling of the face and hands?
+Kuchli chanqoq, 8 soatdan beri siymaslik, koʻz choʻkishi yoki kuchli holsizlik bormi?	Сильная жажда, нет мочи 8 часов, запавшие глаза или сильная слабость?	Severe thirst, no urine for 8 hours, sunken eyes or marked weakness?
+Kuchli nafas qisishi yoki lablar koʻkarishi bormi?	Сильная одышка или посинение губ?	Severe breathlessness or blue lips?
+Kuchli qon ketishi yoki qorinda kuchli, doimiy ogʻriq bormi?	Сильное кровотечение или сильная постоянная боль в животе?	Heavy bleeding or severe, constant abdominal pain?
+Kuniga koʻp marta qayt qilyapsiz va ovqat, suv ushlanmayaptimi?	Рвота много раз в день, не удерживается еда и вода?	Vomiting many times a day and can't keep food or water down?
+Kuyish kaftdan katta yoki pufak paydo boʻldimi?	Ожог больше ладони или появились пузыри?	Is the burn larger than a palm, or has it blistered?
+Kuyish katta maydonda (bemor kaftidan 10 baravar katta) yoki yuz, nafas yoʻllari kuyganmi?	Ожог большой площади (в 10 раз больше ладони пациента) или обожжены лицо, дыхательные пути?	Is the burn large (10 times the patient's palm) or on the face or airways?
+Lab, til yoki tirnoqlar koʻkarib ketdimi?	Посинели губы, язык или ногти?	Have the lips, tongue or nails turned blue?
+Nafas olganda ogʻriq kuchayadimi va yaqinda operatsiya, uzoq yoʻl yoki bir oyoq shishishi boʻlganmi?	Боль усиливается при вдохе, и недавно была операция, долгая поездка или отёк одной ноги?	Does it hurt more when breathing, after recent surgery, a long journey or one swollen leg?
+Nafas olganda qovurgʻalar orasi ichiga tortilyaptimi?	Втягиваются межрёберные промежутки при вдохе?	Is the skin between the ribs pulling in with each breath?
+Nafas olish juda qiyinmi?	Очень трудно дышать?	Is breathing very difficult?
+Nafas olish yoki soʻlak yutish juda qiyin, ogʻizdan soʻlak oqyaptimi?	Очень трудно дышать или глотать слюну, течёт слюна изо рта?	Is it very hard to breathe or swallow saliva, with drooling?
+Nafas qisishi faqat jismoniy zoʻriqishda, bir necha haftadan beri sekin kuchayib kelyaptimi?	Одышка только при нагрузке и медленно нарастает несколько недель?	Is the breathlessness only on exertion, slowly worsening over weeks?
+Ogʻiz ochish qiyin va tomoqning bir tomonida kuchli shish bormi?	Трудно открыть рот и сильный отёк с одной стороны горла?	Is it hard to open the mouth, with severe swelling on one side of the throat?
+Ogʻriq 15 daqiqadan beri oʻtmayaptimi?	Боль не проходит больше 15 минут?	Has the pain lasted more than 15 minutes?
+Ogʻriq 6 haftadan koʻp davom etyaptimi?	Боль длится больше 6 недель?	Has the pain lasted more than 6 weeks?
+Ogʻriq bir necha kundan beri har kuni kuchayib, ertalab qusish bilan kechyaptimi?	Боль несколько дней усиливается с каждым днём, по утрам с рвотой?	Has the pain worsened daily for several days, with morning vomiting?
+Ogʻriq bir nuqtada, bosganda yoki gavdani burganda kuchayadimi?	Боль в одной точке, усиливается при нажатии или повороте туловища?	Is the pain in one spot, worse when pressed or when twisting?
+Ogʻriq chap qoʻl, jagʻ, boʻyin yoki kurakka tarqalyaptimi?	Боль отдаёт в левую руку, челюсть, шею или лопатку?	Does the pain spread to the left arm, jaw, neck or shoulder blade?
+Ogʻriq ezuvchi, siquvchi yoki koʻkrakka ogʻir yuk bosgandek boʻlyaptimi?	Боль давящая, сжимающая, будто тяжесть на груди?	Is the pain crushing, squeezing, or like a heavy weight on the chest?
+Ogʻriq isitma bilan birgami?	Боль сопровождается температурой?	Is the pain accompanied by fever?
+Ogʻriq juda kuchli va 2 soatdan beri oʻtmayaptimi?	Боль очень сильная и не проходит 2 часа?	Is the pain very severe and lasting over 2 hours?
+Ogʻriq ovqatdan keyin takrorlanadimi yoki bir necha haftadan beri bormi?	Боль повторяется после еды или длится несколько недель?	Does the pain recur after meals, or has it lasted several weeks?
+Ogʻriq oʻng pastki qismda boʻlib, kuchayib boryapti yoki yurganda kuchayadimi?	Боль справа внизу, нарастает или усиливается при ходьбе?	Is the pain in the lower right, getting worse or worse when walking?
+Ogʻriq toʻsatdan, yirtilgandek boshlanib, qorin yoki koʻkrakka ham oʻtyaptimi?	Боль началась внезапно, как разрыв, и отдаёт в живот или грудь?	Did the pain start suddenly, tearing, spreading to the abdomen or chest?
+Ogʻriq yurganda yoki zinapoyaga chiqqanda paydo boʻlib, dam olganda oʻtadimi?	Боль появляется при ходьбе или подъёме по лестнице и проходит в покое?	Does the pain come on walking or climbing stairs and ease with rest?
+Oyoqlar shishib, yotganda nafas qisishi kuchayadimi?	Отекают ноги и одышка усиливается лёжа?	Are the legs swollen, with breathlessness worse lying down?
+Oyoqlarda toʻsatdan kuchsizlik, chot sohasida uvishish yoki siydik, ichni tuta olmaslik bormi?	Внезапная слабость в ногах, онемение в паху или недержание мочи или кала?	Sudden leg weakness, numbness in the groin, or loss of bladder or bowel control?
+Qandli diabet bor va qand darajasi beqarormi?	Есть диабет и уровень сахара нестабилен?	Do you have diabetes with unstable sugar levels?
+Qayt qilish bilan birga ensa qotishi yoki kuchli bosh ogʻrigʻi bormi?	Вместе с рвотой — одеревенение затылка или сильная головная боль?	With the vomiting, is there a stiff neck or severe headache?
+Qayt qilish toʻxtamayapti, ich kelmay, gaz ham chiqmayaptimi?	Рвота не прекращается, нет стула и газы не отходят?	Is vomiting non-stop, with no stool and no wind?
+Qichishish bir necha kundan beri, uyquga xalaqit beryaptimi?	Зуд несколько дней, мешает спать?	Has the itching lasted several days and kept you awake?
+Qisqa vaqt hushdan ketib, keyin oʻziga keldimi?	Ненадолго потерял сознание, затем пришёл в себя?	Did they faint briefly and then recover?
+Qogʻonoq suvi ketdimi?	Отошли воды?	Have your waters broken?
+Qon bosimi 180/110 dan yuqori, lekin boshqa belgi yoʻqmi?	Давление выше 180/110, но других признаков нет?	Is blood pressure above 180/110 with no other signs?
+Qon bosimi 180/120 dan yuqori va bosh ogʻrigʻi yoki koʻrish buzilishi bormi?	Давление выше 180/120 и есть головная боль или нарушение зрения?	Is blood pressure above 180/120 with a headache or vision problems?
+Qon bosimingiz 180/110 yoki undan yuqorimi?	Ваше давление 180/110 или выше?	Is your blood pressure 180/110 or higher?
+Qon qusyapsizmi yoki axlat qora, qatronsimonmi?	Рвота кровью или стул чёрный, дёгтеобразный?	Are you vomiting blood, or is your stool black and tarry?
+Qorin taxtadek qattiq va unga tegish juda ogʻriqlimi?	Живот твёрдый как доска и очень болезнен при прикосновении?	Is the abdomen board-hard and very painful to touch?
+Qusuqda yoki axlatda koʻp qon bormi?	Много крови в рвоте или стуле?	Is there a lot of blood in the vomit or stool?
+Siydikda qon bormi?	Есть кровь в моче?	Is there blood in the urine?
+Siyganda achishish yoki belning bir tomonida ogʻriq bormi?	Жжение при мочеиспускании или боль с одной стороны поясницы?	Burning when urinating, or pain on one side of the lower back?
+Siyganda achishish yoki isitma bormi?	Жжение при мочеиспускании или температура?	Burning when urinating, or fever?
+Sovuq ter, nafas qisishi, koʻngil aynishi yoki kuchli holsizlik bilan birgami?	Вместе с холодным потом, одышкой, тошнотой или сильной слабостью?	Is it with cold sweat, breathlessness, nausea or severe weakness?
+Suyak singanga oʻxshaydimi (shakli oʻzgargan, tayanib boʻlmaydi)?	Похоже на перелом (изменилась форма, нельзя опереться)?	Does it look broken (misshapen, can't bear weight)?
+Talvasa boʻldimi?	Были судороги?	Was there a seizure?
+Teri qizarib, shishib, tez kengayib boryapti va isitma bormi?	Кожа покраснела, отекла, область быстро растёт и есть температура?	Is the skin red, swollen and spreading fast, with fever?
+Teri yoki koʻz oqi sargʻaydimi?	Пожелтели кожа или белки глаз?	Have the skin or whites of the eyes turned yellow?
+Terida koʻp pufaklar bor va ogʻiz yoki koʻz shilliq qavati ham zararlandimi?	Много пузырей на коже и поражены слизистые рта или глаз?	Are there many blisters, with the mouth or eyes also affected?
+Teridagi toshma stakan bilan bosganda yoʻqolmayaptimi?	Сыпь не исчезает при надавливании стаканом?	Does the rash stay when you press a glass on it?
+Tik turganda qisqa bosh aylanishi boʻlib, tez oʻtib ketadimi?	Кратковременное головокружение при вставании, быстро проходит?	Brief dizziness on standing that passes quickly?
+Tomoq ogʻrigʻi 1 haftadan koʻp davom etyaptimi?	Боль в горле длится больше недели?	Has the sore throat lasted more than a week?
+Toshma stakan bilan bosganda yoʻqolmaydi va isitma bormi?	Сыпь не исчезает при надавливании стаканом и есть температура?	Does the rash stay under a pressed glass, with fever?
+Toʻsatdan boshlandi va koʻkrak ogʻrigʻi bilan birgami?	Началось внезапно и сопровождается болью в груди?	Did it start suddenly, with chest pain?
+Umuman siya olmayapsizmi va qorin pastida ogʻriq bormi?	Совсем не можете помочиться и болит низ живота?	Can't pass urine at all, with lower abdominal pain?
+Yangi dori ichgandan keyin toshma chiqdimi?	Сыпь появилась после нового лекарства?	Did the rash appear after a new medicine?
+Yaqinda bezgak tarqalgan mamlakatga borganmisiz?	Недавно были в стране, где распространена малярия?	Have you recently been to a country with malaria?
+Yara chuqur, chetlari ochilib turibdi yoki ichida begona jism bormi?	Рана глубокая, края расходятся или внутри инородное тело?	Is the wound deep, gaping, or with something stuck in it?
+Yara qizarib, yiringlab, shishib boryaptimi?	Рана краснеет, гноится и отекает?	Is the wound red, oozing pus and swelling?
+Yiqilish yoki zarbadan keyin boshlandimi?	Началось после падения или удара?	Did it start after a fall or a blow?
+Yoʻtal 3 haftadan koʻp davom etyaptimi?	Кашель длится больше 3 недель?	Has the cough lasted more than 3 weeks?
+Yoʻtal 3 haftadan koʻp, kechasi terlash yoki ozib ketish bilan kechyaptimi?	Кашель больше 3 недель с ночной потливостью или потерей веса?	Cough for over 3 weeks with night sweats or weight loss?
+Yoʻtalganda «it hurishi»ga oʻxshash ovoz chiqadi va tinch turganda ham xirillayaptimi?	Кашель «лающий», и есть хрип даже в покое?	Is the cough barking, with noisy breathing even at rest?
+Yuz qiyshayishi, gap buzilishi yoki bir tomonda kuchsizlik bormi?	Перекос лица, нарушение речи или слабость с одной стороны?	Face drooping, slurred speech or weakness on one side?
+Yuz qiyshayishi, gapning buzilishi, qoʻl yoki oyoqda kuchsizlik bormi?	Перекос лица, нарушение речи, слабость в руке или ноге?	Face drooping, slurred speech, or arm or leg weakness?
+Zanglagan narsa kirdi va oxirgi qoqshol emlashi 10 yildan oldin boʻlganmi?	Ранение ржавым предметом, а последняя прививка от столбняка была более 10 лет назад?	Was it a rusty object, with your last tetanus shot over 10 years ago?
+# --- uyda parvarish
+Dam oling va koʻp suyuqlik iching.	Отдыхайте и пейте больше жидкости.	Rest and drink plenty of fluids.
+Dam oling, suyuqlik iching.	Отдыхайте, пейте жидкость.	Rest and drink fluids.
+Dori faqat shifokor yoki farmatsevt maslahati bilan.	Лекарства — только по совету врача или фармацевта.	Medicines only on a doctor's or pharmacist's advice.
+Ekranga qarash vaqtini kamaytiring.	Меньше смотрите на экран.	Cut down on screen time.
+Haroratni har 4–6 soatda oʻlchab yozib boring.	Измеряйте и записывайте температуру каждые 4–6 часов.	Measure and note the temperature every 4–6 hours.
+Iliq ichimliklar iching.	Пейте тёплые напитки.	Drink warm drinks.
+Iliq suyuqlik, asal (1 yoshdan katta bolalar va kattalarga) yordam beradi.	Помогают тёплое питьё и мёд (детям старше 1 года и взрослым).	Warm drinks and honey (for adults and children over 1) help.
+Iliq tuzli suv bilan chayqang.	Полощите тёплой солёной водой.	Gargle with warm salt water.
+Isitma tushiruvchi dorini yosh va vaznga mos dozada, yoʻriqnomaga koʻra bering.	Жаропонижающее давайте в дозе по возрасту и весу, согласно инструкции.	Give a fever reducer at the dose for age and weight, following the leaflet.
+Koʻp suyuqlik iching, yengil kiyining.	Пейте больше жидкости, одевайтесь легко.	Drink plenty and dress lightly.
+Koʻproq suv iching.	Пейте больше воды.	Drink more water.
+Kuyishni 20 daqiqa sovuq (muzli emas) oqar suvga tuting.	Держите ожог 20 минут под прохладной (не ледяной) проточной водой.	Hold the burn under cool (not icy) running water for 20 minutes.
+Ogʻir jismoniy ish qilmang.	Избегайте тяжёлой физической работы.	Avoid heavy physical work.
+Ogʻir yuk koʻtarmang, iliq kompress qiling.	Не поднимайте тяжести, делайте тёплый компресс.	Don't lift heavy things; use a warm compress.
+Ozroq-ozroq suv iching.	Пейте воду понемногу.	Sip water little and often.
+Oʻtirib yoki yotib dam oling, keskin turmang.	Отдыхайте сидя или лёжа, не вставайте резко.	Rest sitting or lying down; don't stand up suddenly.
+Qon bosimini oʻlchab yozib boring.	Измеряйте и записывайте давление.	Measure and note your blood pressure.
+Qorongʻi, tinch xonada dam oling.	Отдохните в тёмной тихой комнате.	Rest in a dark, quiet room.
+Qoʻlni sovun bilan yuving, oila aʼzolariga alohida sochiq bering.	Мойте руки с мылом, дайте членам семьи отдельные полотенца.	Wash hands with soap; give family members separate towels.
+Siydikni uzoq ushlab turmang.	Не терпите долго с мочеиспусканием.	Don't hold your urine for long.
+Suv iching, ovqatni oʻtkazib yubormang.	Пейте воду, не пропускайте приём пищи.	Drink water and don't skip meals.
+Teri qashlamang, sovuq kompress qiling.	Не расчёсывайте кожу, делайте холодный компресс.	Don't scratch; use a cold compress.
+Tuz-suv eritmasini (masalan, dorixonadagi regidratatsiya kukuni) ozroq-ozroq, tez-tez iching.	Пейте солевой раствор (например, порошок для регидратации из аптеки) понемногу и часто.	Sip an oral rehydration solution (e.g. pharmacy rehydration powder) little and often.
+Xonani shamollatib turing, chekmang.	Проветривайте комнату, не курите.	Air the room and don't smoke.
+Yangi kosmetika, kir yuvish vositasi yoki ovqatni toʻxtatib koʻring.	Попробуйте отказаться от новой косметики, моющего средства или продукта.	Try stopping any new cosmetics, detergent or food.
+Yarani oqar toza suv bilan yuving, toza bint bilan bosib turing.	Промойте рану чистой проточной водой и прижмите чистым бинтом.	Rinse the wound under clean running water and press with a clean bandage.
+Yengil ovqat yeng, yogʻli va achchiq ovqatdan saqlaning.	Ешьте лёгкую пищу, избегайте жирного и острого.	Eat light food; avoid fatty and spicy dishes.
+Yotib qolmang: yengil harakat tiklanishni tezlashtiradi.	Не лежите постоянно: лёгкое движение ускоряет восстановление.	Don't stay in bed: light movement speeds recovery.
+# --- qayta tekshirish belgilari
+Isitma 3 kundan oshsa	Если температура держится больше 3 дней	If the fever lasts more than 3 days
+Nafas qisishi paydo boʻlsa	Если появится одышка	If you become short of breath
+Qon tupursa	Если появится кровь в мокроте	If there is blood in the phlegm
+Ogʻriq ezuvchi boʻlib qolsa yoki qoʻl, jagʻga tarqalsa	Если боль станет давящей или отдаст в руку, челюсть	If the pain becomes crushing or spreads to the arm or jaw
+Nafas qisishi yoki sovuq ter paydo boʻlsa	Если появятся одышка или холодный пот	If breathlessness or cold sweat appears
+Gapirish qiyinlashsa yoki lablar koʻkarsa	Если станет трудно говорить или посинеют губы	If speaking gets hard or the lips turn blue
+Hush chalkashsa	Если появится спутанность сознания	If confusion appears
+Ogʻriq toʻsatdan juda kuchayib ketsa	Если боль внезапно резко усилится	If the pain suddenly gets much worse
+Isitma va ensa qotishi qoʻshilsa	Если добавятся температура и одеревенение затылка	If fever and a stiff neck appear
+Yuz, qoʻl yoki gapda oʻzgarish boʻlsa	Если изменятся лицо, рука или речь	If there are changes in the face, arm or speech
+Bosganda yoʻqolmaydigan toshma chiqsa	Если появится сыпь, не исчезающая при надавливании	If a rash appears that doesn't fade under pressure
+Ensa qotsa yoki hush chalkashsa	Если одеревенеет затылок или спутается сознание	If the neck stiffens or confusion appears
+Bola suyuqlik ichmay qolsa	Если ребёнок перестанет пить	If the child stops drinking
+Ogʻriq kuchayib, bir joyga (ayniqsa oʻng pastga) toʻplansa	Если боль усилится и сосредоточится в одном месте (особенно справа внизу)	If the pain worsens and settles in one spot (especially lower right)
+Qon qusish yoki qora axlat boʻlsa	Если будет рвота кровью или чёрный стул	If you vomit blood or pass black stool
+Isitma qoʻshilsa	Если появится температура	If a fever develops
+Yutish yoki nafas olish qiyinlashsa	Если станет трудно глотать или дышать	If swallowing or breathing gets hard
+Ogʻiz ochilmay qolsa	Если перестанет открываться рот	If you can't open your mouth
+Siydik kamayib ketsa	Если мочи станет мало	If you pass much less urine
+Axlatda qon paydo boʻlsa	Если в стуле появится кровь	If blood appears in the stool
+Bola sust boʻlib qolsa	Если ребёнок станет вялым	If the child becomes floppy
+Hushdan ketsa	Если потеряет сознание	If they faint
+Koʻkrak ogʻrisa	Если заболит в груди	If chest pain appears
+Belda ogʻriq va titroq paydo boʻlsa	Если появятся боль в пояснице и озноб	If back pain and chills appear
+Siya olmay qolsangiz	Если не сможете помочиться	If you can't pass urine
+Oyoqlarda kuchsizlik yoki uvishish paydo boʻlsa	Если появятся слабость или онемение в ногах	If leg weakness or numbness appears
+Siydik yoki ichni tuta olmasangiz	Если не сможете удерживать мочу или кал	If you lose bladder or bowel control
+Yuz yoki til shishsa	Если опухнут лицо или язык	If the face or tongue swells
+Toshma bosganda yoʻqolmasa va isitma boʻlsa	Если сыпь не исчезает при надавливании и есть температура	If the rash doesn't fade under pressure and there is fever
+Yara qizarib, yiringlasa yoki isitma chiqsa	Если рана покраснеет, загноится или поднимется температура	If the wound turns red, oozes pus or a fever starts
+Barmoqlar uvishsa yoki rangi oʻzgarsa	Если пальцы онемеют или изменят цвет	If the fingers go numb or change colour
+Qon ketsa yoki qogʻonoq suvi ketsa	Если начнётся кровотечение или отойдут воды	If there is bleeding or your waters break
+Bola harakati kamaysa	Если шевеления ребёнка станут реже	If the baby moves less
+Kuchli bosh ogʻrigʻi va shish paydo boʻlsa	Если появятся сильная головная боль и отёки	If a severe headache and swelling appear
+# --- bilim bazasi matnlari
+— 14 ta alomat, 103 ta savol. Pilotdan oldin kamida ikki shifokor tasdigʻidan oʻtadi. Xato topsangiz,	— 14 симптомов, 103 вопроса. До пилота проходит утверждение не менее чем у двух врачей. Если найдёте ошибку,	— 14 symptoms, 103 questions. Approved by at least two doctors before the pilot. If you find an error,
+Bu parol juda keng tarqalgan, boshqasini tanlang	Этот пароль слишком распространён, выберите другой	This password is too common; choose another
+Bu profilda tugʻilgan sana koʻrsatilmagan. Shu tekshiruv uchun tanlang yoki	В этом профиле не указана дата рождения. Выберите для этой проверки или	This profile has no date of birth. Choose one for this check or
+# --- shifoxonalar
+Oilaviy poliklinika	Семейная поликлиника	Family polyclinic
+Shoshilinch qabulxona	Приёмное отделение	Emergency department
+Viloyat koʻp tarmoqli tibbiyot markazi, qabulxona (namuna)	Областной многопрофильный медицинский центр, приёмное отделение (образец)	Regional multi-specialty medical centre, emergency department (sample)
+Tuman tibbiyot birlashmasi, qabulxona (namuna)	Районное медицинское объединение, приёмное отделение (образец)	District medical association, emergency department (sample)
+Qarshi shahri, markaziy qism	г. Карши, центр	Qarshi city, centre
+Qarshi shahri, shimoliy qism	г. Карши, северная часть	Qarshi city, north
+Qarshi tumani, mahalla markazi	Каршинский район, центр махалли	Qarshi district, mahalla centre
+Qarshi tumani markazi	Центр Каршинского района	Qarshi district centre
+Du–Sha, 8:00–18:00	Пн–Сб, 8:00–18:00	Mon–Sat, 8:00–18:00
+Du–Ju, 8:00–17:00	Пн–Пт, 8:00–17:00	Mon–Fri, 8:00–17:00
+Har kuni, 24 soat	Ежедневно, круглосуточно	Daily, 24 hours
+# --- hududlar
+Qoraqalpogʻiston Respublikasi	Республика Каракалпакстан	Republic of Karakalpakstan
+Toshkent shahri	г. Ташкент	Tashkent city
+Andijon viloyati	Андижанская область	Andijan Region
+Buxoro viloyati	Бухарская область	Bukhara Region
+Fargʻona viloyati	Ферганская область	Fergana Region
+Jizzax viloyati	Джизакская область	Jizzakh Region
+Xorazm viloyati	Хорезмская область	Khorezm Region
+Namangan viloyati	Наманганская область	Namangan Region
+Navoiy viloyati	Навоийская область	Navoi Region
+Qashqadaryo viloyati	Кашкадарьинская область	Kashkadarya Region
+Samarqand viloyati	Самаркандская область	Samarkand Region
+Sirdaryo viloyati	Сырдарьинская область	Syrdarya Region
+Surxondaryo viloyati	Сурхандарьинская область	Surkhandarya Region
+Toshkent viloyati	Ташкентская область	Tashkent Region
+Qarshi shahri	г. Карши	Qarshi city
+Shahrisabz shahri	г. Шахрисабз	Shahrisabz city
+Qarshi tumani	Каршинский район	Qarshi district
+Shahrisabz tumani	Шахрисабзский район	Shahrisabz district
+Kitob tumani	Китабский район	Kitob district
+Yakkabogʻ tumani	Яккабагский район	Yakkabog district
+Gʻuzor tumani	Гузарский район	Guzor district
+Dehqonobod tumani	Дехканабадский район	Dehqonobod district
+Qamashi tumani	Камашинский район	Qamashi district
+Kasbi tumani	Касбийский район	Kasbi district
+Koson tumani	Касанский район	Koson district
+Mirishkor tumani	Миришкорский район	Mirishkor district
+Muborak tumani	Мубарекский район	Muborak district
+Nishon tumani	Нишанский район	Nishon district
+Chiroqchi tumani	Чиракчинский район	Chiroqchi district
+Koʻkdala tumani	Кукдалинский район	Kokdala district
+# --- server xabarlari
+Qarindoshlik notoʻgʻri	Неверно указано родство	Invalid relationship
+Jins notoʻgʻri	Неверно указан пол	Invalid sex
+Hudud notoʻgʻri	Неверно указан регион	Invalid region
+Avval viloyatni tanlang	Сначала выберите область	Choose a region first
+Avval tizimga kiring	Сначала войдите в систему	Please sign in first
+Ruxsat yoʻq	Нет доступа	Access denied
+Juda koʻp urinish. 10 daqiqadan keyin qayta urinib koʻring	Слишком много попыток. Попробуйте через 10 минут	Too many attempts. Try again in 10 minutes
+Kod eskirgan. Yangi kod soʻrang	Код устарел. Запросите новый	The code has expired. Request a new one
+Urinishlar tugadi. Yangi kod soʻrang	Попытки закончились. Запросите новый код	No attempts left. Request a new code
+Telefon raqami notoʻgʻri. Masalan: +998 90 123 45 67	Неверный номер телефона. Например: +998 90 123 45 67	Invalid phone number. For example: +998 90 123 45 67
+Foydalanish shartlari va sogʻliq maʼlumotlariga rozilik majburiy	Согласие с условиями использования и на обработку медицинских данных обязательно	Consent to the terms and to health data processing is required
+Bu raqam roʻyxatdan oʻtgan. Kiring yoki parolni tiklang	Этот номер уже зарегистрирован. Войдите или восстановите пароль	This number is already registered. Sign in or reset your password
+Bu raqam roʻyxatdan oʻtgan	Этот номер уже зарегистрирован	This number is already registered
+Telefon raqami yoki parol notoʻgʻri	Неверный номер телефона или пароль	Wrong phone number or password
+Telefon raqami notoʻgʻri	Неверный номер телефона	Invalid phone number
+Kod eskirgan	Код устарел	The code has expired
+Juda koʻp urinish, keyinroq qayta urinib koʻring	Слишком много попыток, попробуйте позже	Too many attempts; try again later
+Profil topilmadi	Профиль не найден	Profile not found
+Xizmatdan foydalanish uchun ikkala rozilik majburiy	Для использования сервиса оба согласия обязательны	Both consents are required to use the service
+Joriy parol notoʻgʻri	Неверный текущий пароль	Current password is wrong
+Parol notoʻgʻri	Неверный пароль	Wrong password
+«Men» profili allaqachon mavjud	Профиль «Я» уже существует	The "Me" profile already exists
+Asosiy profilni oʻchirib boʻlmaydi	Основной профиль нельзя удалить	The main profile cannot be deleted
+Tekshiruv yakunlanmagan	Проверка не завершена	The check is not complete
+Tekshiruv topilmadi	Проверка не найдена	Check not found
+Javob notoʻgʻri	Неверный ответ	Invalid answer
+Vaqtlar notoʻgʻri (1–6 ta, SS:DD)	Неверное время (1–6 значений, ЧЧ:ММ)	Invalid times (1–6 values, HH:MM)
+Matn kiriting	Введите текст	Enter some text
+Javoblar notoʻgʻri	Неверные ответы	Invalid answers
+Daraja notoʻgʻri	Неверный уровень	Invalid level
+Alomat notoʻgʻri	Неверный симптом	Invalid symptom
+Alomat tanlanmagan	Симптом не выбран	No symptom selected
+Baho kiritilmagan	Оценка не указана	No rating given
+Telefon yoki rol notoʻgʻri	Неверный телефон или роль	Invalid phone or role
+Foydalanuvchi topilmadi	Пользователь не найден	User not found
+Email notoʻgʻri	Неверный email	Invalid email
+Javob olish uchun telefon yoki email kiriting	Укажите телефон или email, чтобы получить ответ	Enter a phone or email to receive a reply
+Murojaatni batafsilroq yozing (kamida 20 belgi)	Опишите обращение подробнее (не менее 20 символов)	Please describe your appeal in more detail (at least 20 characters)
+Murojaat topilmadi	Обращение не найдено	Appeal not found
+Holat notoʻgʻri	Неверный статус	Invalid status
+Juda koʻp murojaat. Bir soatdan keyin qayta urinib koʻring	Слишком много обращений. Попробуйте через час	Too many appeals. Try again in an hour
+Soʻrov rad etildi	Запрос отклонён	Request rejected
+Juda koʻp soʻrov	Слишком много запросов	Too many requests
+Notoʻgʻri JSON	Неверный JSON	Invalid JSON
+Soʻrov juda katta	Запрос слишком большой	Request too large
+Serverda xatolik. Keyinroq qayta urinib koʻring	Ошибка сервера. Попробуйте позже	Server error. Please try again later
+Tasdiqlash uchun OCHIRISH soʻzini yozing	Для подтверждения напишите слово OCHIRISH	Type the word OCHIRISH to confirm
+Muassasa	Учреждение	Facility
+Sana	Дата	Date
+versiya	версия	version
+B	B	B

@@ -1,0 +1,33 @@
+{
+  "name": "shifoyol",
+  "version": "1.0.0",
+  "description": "ShifoYoʻl — oʻzbek tilidagi tibbiy yoʻnaltirish xizmati: triaj, shaxsiy kabinet, oila profillari, OneID",
+  "main": "server/index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "node tests/e2e/run.js",
+    "vignettes": "node tests/vignettes-report.js",
+    "key": "node -e \"console.log(require('crypto').randomBytes(32).toString('base64'))\""
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.65.1",
+    "supertest": "^7.3.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,13 @@
+ShifoYoʻl — klinik vinyetkalar hisoboti (52 ta)
+
+Aniq daraja mosligi:            52/52 (100.0%)
+103 holatlarini aniqlash:       100.0%
+Past baholash (xavfli xato):    0
+Ortiqcha baholash:              0
+Erkin matndan alomatni topish:  52/52 (100.0%)
+Oʻrtacha savollar soni:         4.3
+
+Toifa boʻyicha (Semigran 2015 dagi uch toifaga mos):
+  shoshilinch  25/25 toifa toʻgʻri, 25/25 aniq daraja
+  shifokor     19/19 toifa toʻgʻri, 19/19 aniq daraja
+  uyda         8/8 toifa toʻgʻri, 8/8 aniq daraja
