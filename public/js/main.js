@@ -1,4 +1,4 @@
-import { $, $$, esc, api, state, loadMe, setRoutes, render, navigate, setLang, lang, setContrast, setSize, store, applyScript, icon, toast, tr, KB } from "./core.js";
+import { $, $$, esc, api, state, loadMe, setRoutes, render, navigate, setLang, lang, setContrast, setSize, store, applyScript, icon, toast, tr, KB, initials } from "./core.js";
 import * as P from "./views/pages.js";
 import * as H from "./views/home.js";
 import * as A from "./views/auth.js";
@@ -35,8 +35,8 @@ const ROUTES = [
 function renderAccount() {
   const slot = $("#account-slot");
   slot.innerHTML = state.me
-    ? `<a class="head-link" href="/kabinet" data-link>${icon("user")}<span>${esc(state.me.name.split(" ")[0])}</span></a>`
-    : `<a class="head-link" href="/kirish" data-link>${icon("user")}<span>Kirish</span></a>`;
+    ? `<a class="head-link" href="/kabinet" data-link aria-label="Shaxsiy kabinet"><span class="ava" aria-hidden="true">${esc(initials(state.me.name))}</span><span class="nm">${esc(state.me.name.split(" ")[0])}</span></a>`
+    : `<a class="head-link guest" href="/kirish" data-link aria-label="Kirish">${icon("user")}<span>Kirish</span></a>`;
   applyScript(slot);
 }
 window.__renderAccount = renderAccount;
@@ -61,14 +61,49 @@ $$("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.datas
 $$("[data-contrast]").forEach(b => b.addEventListener("click", () => setContrast(b.dataset.contrast)));
 $$("[data-size]").forEach(b => b.addEventListener("click", () => setSize(b.dataset.size)));
 setContrast(store.get("sy_contrast", "normal")); setSize(String(store.get("sy_size", "0")));
-$("#menu-btn").addEventListener("click", e => { const nav = $("#nav"); const open = nav.classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded", String(open)); });
+// Mobil: chap panel (rail + boʻlim menyusi) yon tortma sifatida ochiladi
+const closeNav = () => { $("#nav").classList.remove("open"); document.body.classList.remove("nav-open"); $("#scrim").hidden = true; $("#menu-btn").setAttribute("aria-expanded", "false"); };
+$("#menu-btn").addEventListener("click", () => {
+  const open = $("#nav").classList.toggle("open"); document.body.classList.toggle("nav-open", open);
+  $("#scrim").hidden = !open; $("#menu-btn").setAttribute("aria-expanded", String(open));
+});
+$("#scrim").addEventListener("click", closeNav);
+document.addEventListener("keydown", e => { if (e.key === "Escape") { closeNav(); $("#prefs").open = false; } });
+document.addEventListener("click", e => { if (!e.target.closest("#prefs")) $("#prefs").open = false; });
+$("#top-search").addEventListener("submit", e => { e.preventDefault(); const q = $("#top-q").value.trim(); navigate("/qollanma" + (q ? "?q=" + encodeURIComponent(q) : "")); });
 
-// Xizmat menyusi: joriy boʻlim belgilanadi; mobil qurilmada «Menyu» tugmasi bilan ochiladi
-const SECTION = p => ["/tekshiruv", "/qollanma", "/shifoxonalar", "/bemor-huquqlari", "/kabinet"].find(s => p === s || p.startsWith(s + "/") || (s === "/kabinet" && p.startsWith("/kabinet")));
+// Boʻlim menyusi (Atlas 2.0 tuzilishi): har bir boʻlim oʻz roʻyxatiga ega
+const INFO = [["/bemor-huquqlari", "Bemor huquqlari va murojaat"], ["/shifoxonalar", "Yaqin shifoxonalar"], ["/haqida", "Loyiha haqida"], ["/shifokorlar", "Shifokorlar uchun"], ["/hamkorlar", "Hamkorlar uchun"], ["/maxfiylik", "Maxfiylik siyosati"], ["/shartlar", "Foydalanish shartlari"]];
+function subnavFor(path) {
+  if (path.startsWith("/kabinet")) {
+    const l = [["/kabinet", "Bosh sahifa"], ["/kabinet/tekshiruvlar", "Tekshiruvlar"], ["/kabinet/oila", "Oila aʼzolari"], ["/kabinet/dorilar", "Dorilar"], ["/kabinet/murojaatlar", "Murojaatlarim"], ["/kabinet/sozlamalar", "Sozlamalar"]];
+    if (state.me && ["nurse", "admin"].includes(state.me.role)) l.push(["/kabinet/panel", "Hamshira paneli"]);
+    return ["Shaxsiy kabinet", l];
+  }
+  if (path.startsWith("/qollanma")) return ["Alomatlar A–Z", [["/qollanma", "Barcha alomatlar"], ...KB.COMPLAINTS.map(c => ["/qollanma/" + c.id, c.name])]];
+  if (["/kirish", "/royxatdan-otish", "/parolni-tiklash"].includes(path)) return ["Kirish", [["/kirish", "Kirish"], ["/royxatdan-otish", "Roʻyxatdan oʻtish"], ["/parolni-tiklash", "Parolni tiklash"]]];
+  if (INFO.some(([h]) => h === path)) return ["Maʼlumot", INFO];
+  return ["Bosh panel", [["/", "Bosh panel"], ["/tekshiruv", "Alomatni tekshirish"], ["/qollanma", "Alomatlar A–Z"], ["/shifoxonalar", "Yaqin shifoxonalar"], ["/bemor-huquqlari", "Bemor huquqlari"], ["/kabinet", "Shaxsiy kabinet"]]];
+}
+export function setSubnav(title, html) {
+  $("#subnav-body").innerHTML = `<p class="sub-t">${esc(title)}</p>${html}`; applyScript($("#subnav-body"));
+}
+window.__setSubnav = setSubnav;
+function drawSubnav(path) {
+  if (path === "/tekshiruv") return; // tekshiruv sahifasi bosqichlarini oʻzi chizadi
+  const [title, links] = subnavFor(path);
+  const cur = links.map(([h]) => h).filter(h => path === h || (h !== "/" && h !== "/kabinet" && h !== "/qollanma" && path.startsWith(h + "/"))).sort((a, b) => b.length - a.length)[0];
+  setSubnav(title, `<ul class="sub-list">${links.map(([h, l]) => `<li><a href="${h}" data-link${h === cur ? ' aria-current="page"' : ""}>${esc(l)}</a></li>`).join("")}</ul>`);
+}
+
+const SEC = ["/tekshiruv", "/qollanma", "/shifoxonalar", "/bemor-huquqlari", "/kabinet", "/haqida"];
 setRoutes(ROUTES, path => {
-  $("#nav").classList.remove("open"); $("#menu-btn").setAttribute("aria-expanded", "false");
-  const cur = SECTION(path);
-  $$("#nav a").forEach(a => { if (a.getAttribute("href") === cur) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  closeNav();
+  const cur = path === "/" ? "/" : SEC.find(s => path === s || path.startsWith(s + "/"));
+  $$("#nav a[data-sec]").forEach(a => { if (a.dataset.sec === cur) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  const r = ROUTES.find(r => r.re.test(path));
+  $("#page-tab-t").textContent = r && r.title ? r.title : "Bosh panel";
+  drawSubnav(path);
 });
 
 (async () => {

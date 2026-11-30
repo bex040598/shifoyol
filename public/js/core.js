@@ -103,8 +103,9 @@ export function docHead({ crumbs = [], title, updated }) {
   const caption = h && h.disc && h.disc !== title ? `<span class="caption">${esc(h.disc)}</span>` : "";
   const inPage = (h?.tabs || []).filter(([href]) => href.startsWith("#"));
   const links = (h?.tabs || []).filter(([href]) => !href.startsWith("#"));
-  return `<nav class="crumbs" aria-label="Siz shu yerdasiz"><ol><li><a href="/" data-link>Bosh sahifa</a></li>${crumbs.filter(([, l]) => l !== "Fuqarolar uchun").map(([hr, l]) => `<li>${hr ? `<a href="${hr}" data-link>${esc(l)}</a>` : esc(l)}</li>`).join("")}</ol></nav>
-${caption}<h1>${esc(title)}</h1>${updated ? `<p class="updated">Oxirgi yangilanish: ${esc(updated)}</p>` : ""}
+  const back = [...crumbs].reverse().find(([hr]) => hr)?.[0] || "/";
+  return `<nav class="crumbs" aria-label="Siz shu yerdasiz"><ol><li><a href="/" data-link>Bosh panel</a></li>${crumbs.filter(([, l]) => l !== "Fuqarolar uchun").map(([hr, l]) => `<li>${hr ? `<a href="${hr}" data-link>${esc(l)}</a>` : esc(l)}</li>`).join("")}</ol></nav>
+<div class="page-head"><a class="back-btn" href="${back}" data-link aria-label="Orqaga">${icon("back")}</a><div>${caption}<h1>${esc(title)}</h1></div></div>${updated ? `<p class="updated">Oxirgi yangilanish: ${esc(updated)}</p>` : ""}
 ${inPage.length ? `<nav class="contents" aria-label="Mundarija"><h2>Mundarija</h2><ol>${inPage.map(([hr, l]) => `<li><a href="${hr}">${esc(l)}</a></li>`).join("")}</ol></nav>` : ""}
 ${links.length ? `<ul class="related-inline">${links.map(([hr, l]) => `<li><a href="${hr}" data-link>${esc(l)}</a></li>`).join("")}</ul>` : ""}`;
 }
@@ -187,6 +188,17 @@ const P = {
   user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5"/>',
   logout: '<path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
+  grid: '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
+  steth: '<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/>',
+  hospital: '<path d="M4 21V6l8-3 8 3v15z"/><path d="M12 8v6M9 11h6M10 21v-4h4v4"/>',
+  scale: '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',
+  chev: '<path d="M9 6l6 6-6 6"/>',
+  back: '<path d="M15 6l-6 6 6 6"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+  ok: '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'
 };
 export const icon = (name, cls = "icon") => `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true">${P[name] || ""}</svg>`;

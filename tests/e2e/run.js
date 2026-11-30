@@ -58,7 +58,7 @@ const check = (name, ok, extra = "") => { console.log((ok ? "  ✓ " : "  ✗ ")
   await shot(p, "02-check-who");
   await p.click("[data-act=who-next]");
   check("favqulodda belgilar sahifasi (NHS 111 uslubi)", await vis(p, ".opt.emerg"));
-  check("bosqich nomi sarlavha ustida (GOV.UK)", (await p.textContent(".caption")).includes("2-bosqich"));
+  check("bosqichlar chizigʻi (Atlas uslubi)", (await p.textContent(".check-hero .pill")).includes("2-bosqich") && (await p.$$(".stepper li.done")).length === 1);
   check("11 ta favqulodda belgi", (await p.$$(".opt.emerg")).length === 11);
   await shot(p, "03-check-emergency");
   await p.click("[data-act=no-em]");
@@ -114,7 +114,7 @@ const check = (name, ok, extra = "") => { console.log((ok ? "  ✓ " : "  ✗ ")
   check("natija saqlandi", await vis(p, "text=profiliga saqlandi"));
   await shot(p, "10-result-saved");
   await p.goto(base + "/kabinet/tekshiruvlar");
-  await vis(p, ".row-item"); const hc = (await p.$$(".row-item")).length; check("tarixda 2 ta tekshiruv", hc === 2, hc + " ta");
+  await vis(p, ".case"); const hc = (await p.$$(".case")).length; check("tarixda 2 ta tekshiruv", hc === 2, hc + " ta");
   check("bolaning tumani statistikaga tushdi", db.prepare("SELECT COUNT(*) n FROM events WHERE district = 'Kitob tumani'").get().n === 1);
 
   console.log("4. Dorilar, sozlamalar, kirill yozuvi, chiqish va qayta kirish");
@@ -130,9 +130,9 @@ const check = (name, ok, extra = "") => { console.log((ok ? "  ✓ " : "  ✗ ")
   check("kirill yozuvi", (await p.textContent("h1")).includes("Салом"));
   await shot(p, "12-dashboard-cyrillic", false);
   await p.click("[data-lang=ru]");
-  check("rus tili: kabinet", (await p.textContent("h1")).includes("Здравствуйте") && (await p.textContent("#nav")).includes("Проверка симптомов"));
+  check("rus tili: kabinet", (await p.textContent("h1")).includes("Здравствуйте") && (await p.textContent("#nav")).includes("Симптомы"));
   await p.click("[data-lang=en]");
-  check("ingliz tili: kabinet", (await p.textContent("h1")).includes("Hello") && (await p.textContent("#nav")).includes("Symptom check"));
+  check("ingliz tili: kabinet", (await p.textContent("h1")).includes("Hello") && (await p.textContent("#nav")).includes("Symptoms A to Z"));
   await p.goto(base + "/tekshiruv?alomat=bosh");
   check("ingliz tili: tekshiruv sahifasi", await vis(p, "text=Who is this check for?"));
   check("til sahifalar orasida saqlanadi", (await p.getAttribute("html", "lang")) === "en");
@@ -140,14 +140,16 @@ const check = (name, ok, extra = "") => { console.log((ok ? "  ✓ " : "  ✗ ")
   await p.click("[data-lang=lat]");
   check("lotinga qaytdi", await vis(p, "text=Kim uchun tekshiryapsiz?"));
   console.log("4b. Maxsus imkoniyatlar: kontrast va shrift");
+  await p.click("#prefs summary");
   await p.click("[data-contrast=strong]");
   check("kuchli kontrast yoqildi", (await p.getAttribute("html", "data-contrast")) === "strong");
+  if (!(await p.$eval("#prefs", d => d.open))) await p.click("#prefs summary");
   await p.click("[data-size='2']");
   check("katta shrift yoqildi", (await p.getAttribute("html", "data-size")) === "2");
   await p.reload();
   check("sozlamalar qayta yuklashda saqlanadi", (await p.getAttribute("html", "data-contrast")) === "strong" && (await p.getAttribute("html", "data-size")) === "2");
   await shot(p, "12c-contrast-large", false);
-  await p.click("[data-contrast=normal]"); await p.click("[data-size='0']");
+  await p.click("#prefs summary"); await p.click("[data-contrast=normal]"); await p.click("[data-size='0']");
   console.log("4c. Bemor huquqlari va murojaat");
   await p.goto(base + "/bemor-huquqlari");
   await vis(p, ".rights li"); check("huquqlar roʻyxati (24-modda, 10 band)", (await p.$$(".rights li")).length === 10);
@@ -244,10 +246,10 @@ const check = (name, ok, extra = "") => { console.log((ok ? "  ✓ " : "  ✗ ")
   }
 
   for (const [n, setup] of [["kuchli kontrast", "[data-contrast=strong]"], ["rus tili", "[data-lang=ru]"], ["ingliz tili", "[data-lang=en]"]]) {
-    await x.goto(base + "/"); await x.click(setup).catch(async () => { await x.click("#menu-btn"); await x.click(setup); }); await x.waitForTimeout(150);
+    await x.goto(base + "/"); if (setup.includes("contrast")) await x.click("#prefs summary"); await x.click(setup).catch(async () => { await x.click("#menu-btn"); await x.click(setup); }); await x.waitForTimeout(150);
     const r = await new AxeBuilder({ page: x }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
     check(`axe: bosh sahifa (${n})`, r.violations.length === 0, r.violations.map(v => `${v.id}: ${v.nodes[0]?.target}`).join(" | "));
-    if (n === "kuchli kontrast") await x.click("[data-contrast=normal]").catch(() => {});
+    if (n === "kuchli kontrast") { await x.click("#prefs summary").catch(() => {}); await x.click("[data-contrast=normal]").catch(() => {}); }
   }
   check("brauzerda JavaScript va server xatolari yoʻq", errors.length === 0, errors.slice(0, 4).join(" | "));
   await browser.close(); server.close(); db.close();

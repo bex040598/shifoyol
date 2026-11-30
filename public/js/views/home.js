@@ -5,28 +5,52 @@ const UPDATED = "28.11.2026";
 const QUICK = [["isitma", "Isitma"], ["bosh", "Bosh ogʻrigʻi"], ["qorin", "Qorin ogʻrigʻi"], ["yotal", "Yoʻtal, shamollash"], ["kokrak", "Koʻkrak ogʻrigʻi"], ["jarohat", "Jarohat"]];
 
 export function home(main) {
-  main.innerHTML = `<div class="wrap"><div class="grid2">
-<div class="start">
-  <h1>Qayerga va qanchalik tez borish kerakligini bilib oling</h1>
+  const qIcon = { isitma: "alert", bosh: "user", qorin: "check", yotal: "mic", kokrak: "check", jarohat: "shield", nafas: "chart", ich: "pill", tomoq: "mic", teri: "doc", aylanish: "clock", siydik: "doc", bel: "user", homila: "family" };
+  main.innerHTML = `<div class="wrap dash">
+<section class="hero-card" aria-labelledby="h-hero">
+  <div class="chip-row"><span>1–2 daqiqa</span><span>Roʻyxatdan oʻtmasdan</span><span>Internetsiz ham ishlaydi</span></div>
+  <h1 id="h-hero">Qayerga va qanchalik tez borish kerakligini bilib oling</h1>
   <p class="lead">Bir necha savolga javob bering. ShifoYoʻl sizga yoki oila aʼzongizga qaysi yordam kerakligini aytadi: uyda parvarish, oilaviy shifokor, shoshilinch qabulxona yoki 103.</p>
-  <p>Bu xizmatdan foydalaning, agar:</p>
-  <ul><li>oʻzingizni yoki yaqiningizni nima bezovta qilayotganini bilmasangiz;</li><li>qaysi shifokorga borishni bilmasangiz;</li><li>kutish mumkinmi yoki hozir yordam kerakmi — ishonchingiz komil boʻlmasa.</li></ul>
-  <p>Tekshiruv 1–2 daqiqa oladi. Roʻyxatdan oʻtish shart emas.</p>
   <form class="ask" id="ask">
-    <label for="ask-text">Nima bezovta qilyapti? <span class="muted" style="font-weight:400">(ixtiyoriy)</span></label>
+    <label for="ask-text">Nima bezovta qilyapti? <span style="font-weight:400;opacity:.8">(ixtiyoriy)</span></label>
     <span class="hint">Oʻz soʻzingiz bilan yozing. Masalan: kechadan beri boshim ogʻriyapti, isitmam 38</span>
-    <div class="ask-row"><textarea id="ask-text" maxlength="1000"></textarea></div>
-    <button class="btn btn-start btn-lg" type="submit">Boshlash ${icon("arrow")}</button>
+    <div class="ask-row"><textarea id="ask-text" maxlength="1000" rows="1"></textarea><button class="btn btn-start btn-lg" type="submit">Boshlash ${icon("arrow")}</button></div>
   </form>
-  <div class="emergency-box" role="note">
-    <h2>Hayot xavf ostida boʻlsa, kutmang</h2>
-    <p>Nafas qiyin boʻlsa, koʻkrakda kuchli ogʻriq, hushdan ketish, yuz qiyshayishi yoki toʻxtamaydigan qon ketish boʻlsa — hozir <a href="tel:103">103 ga qoʻngʻiroq qiling</a>.</p>
-  </div>
-  <h2>Natija qanday boʻladi</h2>
-  <p>Javoblaringizga qarab beshta darajadan biri chiqadi:</p>
-  <ul class="levels">${[5, 4, 3, 2, 1].map(l => `<li><i style="background:${LEVEL_COLOR[l]}"></i><b>${esc(KB.LEVELS[l].when)}</b><span>${esc(KB.LEVELS[l].title)}</span></li>`).join("")}</ul>
-  <p>Xizmat tashxis qoʻymaydi va dori tavsiya qilmaydi. Savollar shifokorlar tasdiqlaydigan qoidalar asosida tuzilgan. Shubha boʻlsa, har doim shifokorga yuboradi.</p>
-  <h2>Koʻp soʻraladigan savollar</h2>
+</section>
+<div class="dash-row">
+  <div class="stat"><span class="k"><span class="ic">${icon("steth")}</span>Bilim bazasi</span><span class="v">14</span><span class="d">alomat, 103 ta farqlovchi savol</span></div>
+  <div class="stat red"><span class="k"><span class="ic">${icon("alert")}</span>Xavfli belgilar</span><span class="v">11</span><span class="d">birinchi navbatda tekshiriladi</span></div>
+  <div class="stat"><span class="k"><span class="ic">${icon("chart")}</span>Yoʻnaltirish</span><span class="v">5</span><span class="d">daraja: uyda → hozir 103</span></div>
+  <div class="stat"><span class="k"><span class="ic">${icon("globe")}</span>Tillar</span><span class="v">4</span><span class="d">oʻzbek (lotin, kirill), rus, ingliz</span></div>
+</div>
+<div class="grid2">
+  <section class="surface" aria-labelledby="h-quick">
+    <div class="card-h"><h2 id="h-quick">Tez tanlash</h2><a href="/qollanma" data-link class="small">Barcha alomatlar →</a></div>
+    <div class="qgrid">${KB.COMPLAINTS.slice(0, 8).map(c => `<a class="qitem" href="/tekshiruv?alomat=${c.id}" data-link><span class="ic">${icon(qIcon[c.id] || "check")}</span>${esc(c.name)}</a>`).join("")}</div>
+  </section>
+  <section class="emergency-box" aria-labelledby="h-em">
+    <h2 id="h-em">Hayot xavf ostida boʻlsa, kutmang</h2>
+    <p>Nafas qiyin boʻlsa, koʻkrakda kuchli ogʻriq, hushdan ketish, yuz qiyshayishi yoki toʻxtamaydigan qon ketish boʻlsa — hozir qoʻngʻiroq qiling.</p>
+    <a class="btn" href="tel:103">${icon("phone")} 103 ga qoʻngʻiroq qilish</a>
+  </section>
+</div>
+<div class="grid2">
+  <section class="surface" aria-labelledby="h-lv">
+    <div class="card-h"><h2 id="h-lv">Natija qanday boʻladi</h2><span class="status ok">${icon("shield")} Tashxis qoʻyilmaydi</span></div>
+    <ul class="levels">${[5, 4, 3, 2, 1].map(l => `<li><i style="background:${LEVEL_COLOR[l]}"></i><b>${esc(KB.LEVELS[l].when)}</b><span>${esc(KB.LEVELS[l].title)}</span></li>`).join("")}</ul>
+  </section>
+  <section class="surface" aria-labelledby="h-svc">
+    <div class="card-h"><h2 id="h-svc">Boshqa xizmatlar</h2></div>
+    <div class="svc" style="grid-template-columns:1fr">
+      <a href="/shifoxonalar" data-link><span class="ic">${icon("hospital")}</span><span><b>Yaqin shifoxonalar</b><span>Oilaviy poliklinika va qabulxonalar</span></span></a>
+      <a href="/kabinet/oila" data-link><span class="ic">${icon("family")}</span><span><b>Oila aʼzolari profillari</b><span>Bola va keksa ota-onangiz uchun</span></span></a>
+      <a href="/kabinet/dorilar" data-link><span class="ic">${icon("pill")}</span><span><b>Dori eslatmalari</b><span>Shifokor buyurgan dorilar uchun</span></span></a>
+      <a href="/bemor-huquqlari" data-link><span class="ic">${icon("scale")}</span><span><b>Bemor huquqlari va murojaat</b><span>Shikoyat, taklif yoki savol yuborish</span></span></a>
+    </div>
+  </section>
+</div>
+<section class="surface" aria-labelledby="h-faq">
+  <div class="card-h"><h2 id="h-faq">Koʻp soʻraladigan savollar</h2></div>
   ${[["ShifoYoʻl tashxis qoʻyadimi?", "Yoʻq. U faqat qayerga va qanchalik tez borish kerakligini koʻrsatadi. Tashxisni shifokor qoʻyadi."],
      ["Roʻyxatdan oʻtish shartmi?", "Yoʻq. Tekshiruvni darhol boshlashingiz mumkin. Roʻyxatdan oʻtsangiz, oila aʼzolari profillari, tarix va dori eslatmalari saqlanadi."],
      ["Qanday kiraman?", "OneID (id.egov.uz) orqali yoki telefon raqamingiz va parol bilan. Telefon raqami SMS kod bilan tasdiqlanadi."],
@@ -34,20 +58,8 @@ export function home(main) {
      ["Internet sust boʻlsa ishlaydimi?", "Ha. Tekshiruv telefoningizda hisoblanadi, sayt bir marta ochilgandan keyin internetsiz ham ishlaydi."],
      ["DMED'dan farqi nima?", "DMED — qabulga yozilish, elektron karta va retseptlar tizimi. ShifoYoʻl undan oldingi qadam: qaysi shifokorga va qanchalik tez borishni aniqlaydi, natijada DMED havolasini beradi."]]
     .map(([q, a]) => `<details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}
-</div>
-<aside aria-labelledby="rel-h">
-  <h2 id="rel-h">Boshqa xizmatlar</h2>
-  <ul>
-    <li><a href="/qollanma" data-link>Alomatlar A–Z</a><br><span class="small muted">Qachon 103, qachon shifokorga</span></li>
-    <li><a href="/shifoxonalar" data-link>Yaqin shifoxonalar</a><br><span class="small muted">Oilaviy poliklinika va qabulxonalar</span></li>
-    <li><a href="/kabinet/oila" data-link>Oila aʼzolari profillari</a><br><span class="small muted">Bola va keksa ota-onangiz uchun</span></li>
-    <li><a href="/kabinet/dorilar" data-link>Dori eslatmalari</a><br><span class="small muted">Shifokor buyurgan dorilar uchun</span></li>
-    <li><a href="/bemor-huquqlari" data-link>Bemor huquqlari va murojaat</a><br><span class="small muted">Shikoyat, taklif yoki savol yuborish</span></li>
-  </ul>
-  <h2>Tez tanlash</h2>
-  <ul>${QUICK.map(([id, n]) => `<li><a href="/tekshiruv?alomat=${id}" data-link>${esc(n)}</a></li>`).join("")}</ul>
-</aside>
-</div></div>`;
+</section>
+</div>`;
   $("#ask", main).addEventListener("submit", e => {
     e.preventDefault();
     const t = $("#ask-text", main).value.trim();

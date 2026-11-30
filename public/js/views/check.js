@@ -75,7 +75,18 @@ export async function check(main) {
   const chipRow = (items, sel, attr, cls = "") => `<div class="chips ${cls}">${items.map(i => `<button type="button" class="chip" data-${attr}="${esc(i.id)}" aria-pressed="${Array.isArray(sel) ? sel.includes(i.id) : sel === i.id}">${esc(i.label)}</button>`).join("")}</div>`;
   // GOV.UK tartibi: yuqorida «Orqaga» havolasi, sarlavha ustida bosqich nomi (stepper yoʻq)
   const backLink = () => st.screen === "who" ? `<a class="back-link" href="/" data-link>Orqaga</a>` : st.screen === "res" ? "" : `<button type="button" class="back-link" data-act="back">Orqaga</button>`;
-  const caption = () => `<span class="caption">${STEP_OF[st.screen] + 1}-bosqich, jami 5 · ${esc(STEPS[STEP_OF[st.screen]])}</span>`;
+  const caption = () => "";
+  // Atlas 2.0 ariza sahifasi kabi: toʻq sarlavha, raqamli bosqichlar chizigʻi; chap menyuda bosqichlar roʻyxati
+  const hero = () => {
+    const i = STEP_OF[st.screen];
+    const back = st.screen === "who" ? `<a class="back-btn" href="/" data-link aria-label="Orqaga">${icon("back")}</a>` : st.screen === "res" ? "" : `<button type="button" class="back-btn" data-act="back" aria-label="Orqaga">${icon("back")}</button>`;
+    return `<section class="check-hero" aria-label="Tekshiruv bosqichlari"><div class="ch-top">${back}<span class="ch-title" style="font-size:20px;font-weight:700">Alomatni tekshirish</span><span class="pill">${i + 1}-bosqich, jami 5</span></div>
+<ol class="stepper">${STEPS.map((x, k) => `<li class="${k < i ? "done" : k === i ? "now" : ""}"${k === i ? ' aria-current="step"' : ""}><span class="n">${k < i ? "✓" : k + 1}</span><span class="t">${esc(x)}</span>${k === i ? `<span class="s">${i === 4 ? "Tayyor" : "Jarayonda"}</span>` : ""}</li>`).join("")}</ol></section>`;
+  };
+  const sideSteps = () => {
+    const i = STEP_OF[st.screen];
+    window.__setSubnav?.("Tekshiruv bosqichlari", `<ul class="sub-steps">${STEPS.map((x, k) => `<li class="${k < i ? "done" : k === i ? "now" : ""}"><span class="n">${k < i ? "✓" : k + 1}</span>${esc(x)}</li>`).join("")}</ul>`);
+  };
   const BODY = () => {
     const g = (id, shape, label, x, y) => `<g tabindex="0" role="button" aria-label="${esc(label)}" data-region="${id}">${shape.replace('class="rg"', `class="rg${st.region === id ? " sel" : ""}"`)}<text x="${x}" y="${y}" text-anchor="middle">${esc(label)}</text></g>`;
     return `<svg viewBox="0 0 200 330" role="group" aria-label="Tana xaritasi">
@@ -86,7 +97,8 @@ ${g("qol", '<path class="rg" d="M40 84 18 170l14 4 20-70zM160 84l22 86-14 4-20-7
   };
 
   function draw() {
-    const s = st.screen, wrapStart = `<div class="check-page"><div class="wrap check-shell">${backLink()}<div class="${s === "pick" ? "" : "check-col"}">`;
+    const s = st.screen, wrapStart = `<div class="check-page"><div class="wrap check-shell">${hero()}<div class="check-col">`;
+    sideSteps();
     let html = "";
     if (s === "who") {
       const g = st.guest, p = selectedProfile();

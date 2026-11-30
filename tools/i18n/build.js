@@ -8,6 +8,7 @@ const PATTERNS = [
   // [naqsh, русский, English]
   ["(\\d)-bosqich, jami (\\d) · (.+)", "Шаг %1 из %2 · $3", "Step %1 of %2 · $3"],
   ["(\\d)-bosqich, jami (\\d)", "Шаг %1 из %2", "Step %1 of %2"],
+  ["#([0-9A-F]{6,})", "#%1", "#%1"],
   ["Salom, (.+)", "Здравствуйте, %1", "Hello, %1"],
   ["(\\d+)-savol, jami (\\d+) tagacha", "Вопрос %1 (всего до %2)", "Question %1 of up to %2"],
   ["(.+) raqamiga 6 xonali kod yuborildi\\. Kod 5 daqiqa amal qiladi\\.", "На номер %1 отправлен 6-значный код. Код действует 5 минут.", "A 6-digit code was sent to %1. It is valid for 5 minutes."],

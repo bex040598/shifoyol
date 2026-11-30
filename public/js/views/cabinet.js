@@ -76,17 +76,28 @@ ${list.length ? `<ul class="list">${list.slice(0, 5).map(assessRow).join("")}</u
   });
 }
 
+// Atlas «Arizalar» roʻyxati kabi: har bir tekshiruv — raqam, holat va bosqichlar chizigʻi bilan karta
+const caseCard = a => {
+  const st = a.followupOutcome ? 4 : a.followupNeeded ? 3 : 2;
+  const steps = ["Tekshiruv", "Natija", "Tavsiya", "24 soatdan keyin", "Yopildi"];
+  return `<li class="case"><div class="case-top">${levelDot(a.level)}<span class="code">#${esc(String(a.id).slice(0, 8).toUpperCase())}</span><b>${esc(a.complaint)}</b>
+<span class="status${a.followupOutcome ? " ok" : ""}">${a.followupOutcome ? esc(OUT_LABEL[a.followupOutcome] || "Yopildi") : a.followupNeeded ? "Javob kutilmoqda" : "Kuzatuvda"}</span>
+<a class="btn btn-secondary btn-sm" href="/kabinet/tekshiruvlar/${a.id}" data-link>Koʻrish</a></div>
+<p class="small muted" style="margin:0 0 10px">${esc(a.profileName || "")} · ${esc(fmtDate(a.createdAt))} · ${esc(a.title)}</p>
+<ol class="mini-steps">${steps.map((x, k) => `<li class="${k <= st ? "done" : ""}"><span class="n">${k + 1}</span>${esc(x)}</li>`).join("")}</ol></li>`;
+};
+
 export async function history(host) {
   const list = await api("assessments" + (new URLSearchParams(location.search).get("profil") ? "?profileId=" + encodeURIComponent(new URLSearchParams(location.search).get("profil")) : ""));
   shell(host, "tekshiruvlar", `<div class="panel-head"><h1>Tekshiruvlar tarixi</h1><a class="btn btn-primary" href="/tekshiruv" data-link>Yangi tekshiruv</a></div>
-<div class="box">${list.length ? `<ul class="list">${list.map(assessRow).join("")}</ul>` : `<p class="empty">Hali tekshiruv yoʻq.</p>`}</div>`);
+${list.length ? `<ul class="list">${list.map(caseCard).join("")}</ul>` : `<div class="box"><p class="empty">Hali tekshiruv yoʻq.</p></div>`}`);
 }
 
 export async function assessment(host, id) {
   const a = await api("assessments/" + encodeURIComponent(id));
   const r = a.result;
   const panel = shell(host, "tekshiruvlar", `<p class="no-print"><a href="/kabinet/tekshiruvlar" data-link>← Tekshiruvlar</a></p>
-<div class="result-head r${r.level}"><span class="lvl">${esc(a.profileName || "")} · ${esc(fmtDate(a.createdAt))}</span><h1>${esc(r.title)}</h1><p>${esc(r.desc)}</p></div>
+<div class="result-head care r${r.level}"><div class="care-head"><span class="lvl">${esc(a.profileName || "")} · ${esc(fmtDate(a.createdAt))}</span><h1>${esc(r.title)}</h1></div><div class="care-body"><p>${esc(r.desc)}</p></div></div>
 <div class="facts"><div><small>Alomat</small><b>${esc(r.complaint?.name || "Favqulodda belgi")}</b></div><div><small>Qachon</small><b>${esc(r.when)}</b></div><div><small>Mutaxassis</small><b>${esc(r.spec || "Tez yordam")}</b></div></div>
 <div class="box"><h2>Keyingi holat</h2>${a.followupOutcome ? `<p>${esc(OUT_LABEL[a.followupOutcome])} <span class="muted small">(${esc(fmtDate(a.followupAt))})</span></p>` : `<p class="muted">Ahvolingiz qanday?</p>`}
 <div class="actions no-print">${OUTCOMES.map(([v, l]) => `<button class="btn btn-sm ${a.followupOutcome === v ? "btn-primary" : "btn-secondary"}" data-out="${v}">${esc(l)}</button>`).join("")}</div></div>
