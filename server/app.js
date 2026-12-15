@@ -52,7 +52,8 @@ function createApp({ cfg, db, fetchImpl, log = console }) {
   app.use("/api", createAccount(ctx, auth));
   app.use("/api", (req, res) => res.status(404).json({ error: "not_found", message: "Topilmadi" }));
 
-  app.use("/shared", express.static(path.join(ROOT, "shared"), { maxAge: "1h" }));
+  // Triaj dvigateli har doim yangisi boʻlishi kerak: brauzer ETag orqali tekshiradi (max-age 0)
+  app.use("/shared", express.static(path.join(ROOT, "shared"), { maxAge: 0 }));
   app.use("/data", express.static(path.join(ROOT, "data"), { maxAge: "1h" }));
   app.use(express.static(path.join(ROOT, "public"), { setHeaders: (res, f) => { if (/sw\.js$|\.html$/.test(f)) res.setHeader("Cache-Control", "no-cache"); } }));
   // Bir sahifali ilova: kengaytmasiz manzillar index.html ga yoʻnaltiriladi
