@@ -448,3 +448,14 @@ html[data-contrast=strong] .care.r3 .care-head{color:#fff}
 html[data-contrast=strong] .hero-card,html[data-contrast=strong] .check-hero{background:#000}
 
 @media print{.rail,.subnav,.topbar,.site-foot,.no-print,.toast,.check-hero{display:none!important}.app{margin:0;padding:0}body{background:#fff}.surface,.doc,.check-col,.panel{box-shadow:none;padding:0}}
+
+/* Mentor tekshiruvi va «Buriliş» slaydi */
+.mt-table{width:100%;border-collapse:collapse;margin:16px 0}.mt-table th,.mt-table td{border-bottom:1px solid var(--line,#ddd);padding:8px;text-align:left;vertical-align:top}
+.mt-table select{max-width:260px}.mt-danger{background:#fde8e8}.mt-lvl{display:inline-block;min-width:22px;text-align:center;color:#fff;border-radius:6px;font-weight:700;padding:0 6px}
+.buri-slide{aspect-ratio:16/9;max-width:1000px;margin:24px auto;border:2px solid #1f4e9c;border-radius:12px;padding:24px 32px;display:flex;flex-direction:column;background:#fff;color:#111}
+.buri-slide header{display:flex;justify-content:space-between;background:#1f4e9c;color:#fff;margin:-24px -32px 16px;padding:10px 32px;border-radius:10px 10px 0 0;font-weight:700}
+.buri-slide h2{margin:0 0 12px;color:#1f4e9c}.buri-slide h3{margin:8px 0 4px;font-size:15px;color:#1f4e9c}.buri-slide p,.buri-slide li{font-size:14px;line-height:1.4}
+.buri-grid{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:20px;flex:1}.buri-nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:center}
+.buri-nums div{border:2px solid #1f4e9c;border-radius:10px;padding:10px;text-align:center}.buri-nums b{display:block;font-size:30px;color:#1f4e9c}.buri-nums span{font-size:12px}
+.buri-slide footer{font-size:11px;color:#555;margin-top:8px}
+@page buri{size:A4 landscape;margin:8mm}@media print{.mentor-page .no-print{display:none!important}.buri-slide{page:buri;margin:0;max-width:none;width:100%;height:185mm;aspect-ratio:auto;border-width:2px;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
