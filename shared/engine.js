@@ -45,14 +45,18 @@
     const t = normalize(text);
     const tokens = t.trim().split(" ").filter(Boolean);
     const emergency = KB.EMERGENCY_WORDS.some(w => findPhrase(tokens, w) >= 0);
+    // Inkor: "isitma yoʻq", "temperatury net" — inkor qilingan alomat shikoyat deb olinmaydi.
+    // Favqulodda belgilar esa yuqorida toʻliq matndan tekshiriladi (xavfsizlik uchun).
+    const NEG = ["yoq", "emas", "net", "nety"];
+    const ctokens = tokens.filter((w, i) => !NEG.includes(tokens[i + 1]) && !(NEG.includes(tokens[i + 2]) && /^(u|ham|umuman|hech)$/.test(tokens[i + 1] || "")));
     const scores = [];
     for (const [id, words] of Object.entries(KB.SYNONYMS)) {
-      const found = words.map(w => ({ w, at: findPhrase(tokens, w) })).filter(x => x.at >= 0);
+      const found = words.map(w => ({ w, at: findPhrase(ctokens, w) })).filter(x => x.at >= 0);
       if (found.length) scores.push({ id, score: found.length, hits: found.map(x => x.w), pos: Math.min(...found.map(x => x.at)) });
     }
     // "bosh aylanishi" va "bosh ogʻrigʻi" bir-biriga oʻxshaydi: aniqrogʻini qoldiramiz
     const ids = scores.map(s => s.id);
-    if (ids.includes("aylanish") && ids.includes("bosh") && findPhrase(tokens, "bosh ogri") < 0 && findPhrase(tokens, "golov bol") < 0) scores.splice(scores.findIndex(s => s.id === "bosh"), 1);
+    if (ids.includes("aylanish") && ids.includes("bosh") && findPhrase(ctokens, "bosh ogri") < 0 && findPhrase(ctokens, "golov bol") < 0 && !(findPhrase(ctokens, "boshim") >= 0 && findPhrase(ctokens, "ogri") >= 0 && findPhrase(ctokens, "aylan") < 0 && findPhrase(ctokens, "bosim") < 0)) scores.splice(scores.findIndex(s => s.id === "bosh"), 1);
     scores.sort((a, b) => b.score - a.score || a.pos - b.pos);
     return { emergency, complaints: scores.map(s => s.id), matches: scores, normalized: t.trim() };
   }
@@ -120,7 +124,11 @@
     const unknownSerious = [];
     for (let i = 0; i < qs.length; i++) {
       const q = qs[i], a = answers[q.id];
-      if (a === true) return result(q.level, { complaint }, [q.text]);
+      if (a === true) {
+        // Oldingi xavfli savolga "bilmayman" deyilgan boʻlsa, keyingi yengilroq "Ha" darajani pasaytirib yubormasligi kerak
+        if (unknownSerious.length && q.level < 3) return result(3, { complaint }, [q.text, "Ayrim xavfli belgilarni aniqlab boʻlmadi: shifokor koʻrgani maʼqul"]);
+        return result(q.level, { complaint }, [q.text]);
+      }
       if (a === undefined) return { done: false, question: { id: q.id, text: q.text }, index: i, total: qs.length, complaint: { id: complaint.id, name: complaint.name } };
       if (a === "?" && q.level >= 4) unknownSerious.push(q.text);
     }

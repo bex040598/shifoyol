@@ -94,7 +94,7 @@
     C("bosh", "Bosh ogʻrigʻi", "bosh", "Oilaviy shifokor, kerak boʻlsa nevrolog", 1, [
       Q("b1", 5, "Bu hayotingizdagi eng kuchli, bir necha soniyada boshlangan ogʻriqmi?"),
       Q("b2", 5, "Yuz qiyshayishi, gapning buzilishi, qoʻl yoki oyoqda kuchsizlik bormi?"),
-      Q("b3", 5, "Isitma bilan birga ensa qotib qoldimi yoki yorugʻlikka qaray olmaysizmi?"),
+      Q("b3", 5, "Harorat koʻtarilgan va shu bilan birga ensa qotib qoldimi yoki yorugʻlikka qaray olmayapsizmi?"),
       Q("b4", 4, "Boshga zarba tushgandan keyin boshlandimi?"),
       Q("b5", 4, "Koʻrish toʻsatdan buzildimi yoki bir koʻz qattiq ogʻriyaptimi?"),
       Q("b6", 4, "Kuchli bosh ogʻrigʻi bilan birga koʻz oldi qorongʻilashdimi yoki yuz-qoʻl shishdimi?", { pregnant: true }),
@@ -216,11 +216,11 @@
 
   // Erkin matndan alomatni topish uchun sinonimlar (lotin, kirill->lotin, rus tilida keng tarqalgan soʻzlar)
   const SYNONYMS = {
-    kokrak: ["kokrak", "yurak ogri", "yuragim", "yurak sanch", "tosh ogri", "grudi", "grud", "serdce", "serdts"],
+    kokrak: ["kokrak", "yurak ogri", "yuragim", "yurak sanch", "tosh ogri", "tosh ost", "toshim ogri", "toshimda", "grudi", "grud", "serdce", "serdts"],
     nafas: ["nafas", "dim siq", "hansira", "bogil", "odishk", "dyshat", "zadyx", "zadykh"],
-    bosh: ["bosh ogri", "migren", "golova bol", "bolit golov", "golovnaya bol", "bosh yorilay", "bosh lov"],
+    bosh: ["bosh ogri", "boshim", "boshimning", "migren", "golova bol", "bolit golov", "golovnaya bol", "bosh yorilay", "bosh lov"],
     isitma: ["isitma", "harorat", "temperatur", "qizdir", "titrayap", "titroq", "issigim"],
-    qorin: ["qorin", "oshqozon", "jivot", "zhivot", "qornim", "ichak ogri", "kindik"],
+    qorin: ["qorin", "oshqozon", "jigildon", "zarda", "izjog", "kekir", "jivot", "zhivot", "qornim", "ichak ogri", "kindik"],
     yotal: ["yotal", "shamolla", "tumov", "burun", "kashel", "prostud", "balgam"],
     tomoq: ["tomoq", "tamoq", "gorlo", "yutin", "angina", "bodomsimon"],
     ich: ["ich ket", "ichi suyuq", "ich suyuq", "axlat suyuq", "qayt", "qus", "kongil ayn", "ponos", "rvot", "toshnit", "diarey", "zaharlan"],
@@ -231,7 +231,7 @@
     jarohat: ["jarohat", "kesil", "kesib", "kesdi", "kuydi", "kuyish", "kuyib", "yiqil", "sindi", "singan", "tishla", "it qop", "travm", "ozhog", "perelom", "zarba", "urildi", "yara"],
     homila: ["homilador", "qogonoq", "beremen", "tolgoq", "chaqaloq qimirla"]
   };
-  const EMERGENCY_WORDS = ["hushdan ketdi", "hushidan ketdi", "uygonmayapti", "nafas olmayapti", "nafas ololmayapti", "qon toxtamayapti", "talvasa", "tutqanoq", "insult", "falaj", "yuzi qiyshay", "oʻzimni oʻldir", "ozimni oldir", "yashagim kelmayapti", "suitsid", "ne dyshit", "poteryal soznan"];
+  const EMERGENCY_WORDS = ["hushdan ketdi", "hushidan ketdi", "uygonmayapti", "nafas olmayapti", "nafas ololmayapti", "qon toxtamayapti", "talvasa", "tutqanoq", "insult", "falaj", "yuzi qiyshay", "yuzim qiyshay", "qoli kuchsiz", "qolim kuchsiz", "oyogi kuchsiz", "oyogim kuchsiz", "qoli ishlamay", "gapi chalkash", "gapi buzil", "gapira olmay", "tili aylanmay", "tili tutil", "perekosilo", "onemela ruka", "ne mozhet govorit", "oʻzimni oʻldir", "ozimni oldir", "yashagim kelmayapti", "suitsid", "ne dyshit", "poteryal soznan"];
 
-  return { LEVELS, EMERGENCY, AGE_GROUPS, CHRONIC, COMPLAINTS, SYNONYMS, EMERGENCY_WORDS, VERSION: "2026.11.28" };
+  return { LEVELS, EMERGENCY, AGE_GROUPS, CHRONIC, COMPLAINTS, SYNONYMS, EMERGENCY_WORDS, VERSION: "2026.12.15" };
 });
