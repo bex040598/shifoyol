@@ -5,6 +5,7 @@ import * as A from "./views/auth.js";
 import { check } from "./views/check.js";
 import * as C from "./views/cabinet.js";
 import { adminPanel } from "./views/admin.js";
+import { mentor } from "./views/mentor.js";
 
 const ROUTES = [
   { re: /^\/$/, view: H.home },
@@ -18,6 +19,7 @@ const ROUTES = [
   { re: /^\/haqida$/, view: H.about, title: "Loyiha haqida" },
   { re: /^\/bemor-huquqlari$/, view: P.rights, title: "Bemor huquqlari va murojaat" },
   { re: /^\/shifokorlar$/, view: P.doctors, title: "Shifokorlar uchun" },
+  { re: /^\/mentor-tekshiruvi$/, view: mentor, title: "Mentor tekshiruvi" },
   { re: /^\/hamkorlar$/, view: P.partners, title: "Hamkorlar uchun" },
   { re: /^\/maxfiylik$/, view: H.privacy, title: "Maxfiylik siyosati" },
   { re: /^\/shartlar$/, view: H.terms, title: "Foydalanish shartlari" },
