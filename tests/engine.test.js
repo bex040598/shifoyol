@@ -115,7 +115,7 @@ test("xulosa matni javoblarni toʻgʻri aks ettiradi", () => {
   const input = { profile: { age: "kattalar", sex: "f", chronic: ["qand"] }, complaint: "bosh", answers: { b1: false, b2: "?", b3: true }, note: "kechadan beri" };
   const r = E.evaluate(input), s = E.summary(input, r);
   assert.match(s, /Asosiy shikoyat: Bosh ogʻrigʻi/);
-  assert.match(s, /\+ Isitma bilan birga ensa/);
+  assert.match(s, /\+ Harorat koʻtarilgan va shu bilan birga ensa/);
   assert.match(s, /− Bu hayotingizdagi/);
   assert.match(s, /\? Yuz qiyshayishi/);
   assert.match(s, /Qandli diabet/);
@@ -127,4 +127,19 @@ test("lotin -> kirill transliteratsiya", () => {
   assert.equal(T.toCyr("Qoʻngʻiroq qiling"), "Қўнғироқ қилинг");
   assert.equal(T.toCyr("ertaga, maʼlumot, yoʻtal, choy"), "эртага, маълумот, йўтал, чой");
   assert.equal(T.toCyr("103 ga, MVP va https://example.com"), "103 га, MVP ва https://example.com");
+});
+
+test("15.12 tekshiruvidan: inkor, toʻsh, insult belgilari", () => {
+  assert.deepEqual(E.parseText("Boshimning bir tomoni zirqirab ogʻriyapti, isitma yoʻq").complaints, ["bosh"]);
+  assert.equal(E.parseText("Ovqatdan keyin toʻsh ostida achishish").complaints[0], "kokrak");
+  assert.equal(E.parseText("Jigʻildonim qaynayapti").complaints[0], "qorin");
+  for (const t of ["Dadamning chap qoʻli birdan kuchsizlanib qoldi", "gapi chalkashib qoldi", "tili aylanmay qoldi"]) assert.equal(E.parseText(t).emergency, true, t);
+  assert.equal(E.parseText("Boshim aylanyapti").complaints[0], "aylanish");
+});
+
+test("xavfli savolga 'bilmayman', keyin yengil belgiga 'Ha' — daraja 'bugun'dan pasaymaydi", () => {
+  const r = E.evaluate({ profile: { age: "kattalar", sex: "m" }, complaint: "kokrak", answers: { k1: "?", k2: false, k3: false, k4: false, k5: false, k6: false, k7: false, k8: true } });
+  assert.equal(r.level, 3);
+  const r2 = E.evaluate({ profile: { age: "kattalar", sex: "m" }, complaint: "kokrak", answers: { k1: "?", k2: true } });
+  assert.equal(r2.level, 5, "keyingi xavfli belgiga 'Ha' boʻlsa, 103 saqlanadi");
 });
